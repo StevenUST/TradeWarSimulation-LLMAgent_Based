@@ -1,0 +1,98 @@
+The final score is : {'Wait For Action': 0.14285714285714285, 'Declare Trade War': 0.8571428571428571}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war for 6 times and wait for action for 4 times.
+
+2) Reasons for Declare Trade War  
+- Strong domestic political incentives to demonstrate a tough stance and fulfill campaign promises.  
+- Desire to protect critical domestic sectors (e.g., metals) and reduce the trade deficit.  
+- National security considerations justifying aggressive tariff measures.  
+- Administrative feasibility: tariff broadening and customs protocol updates can be implemented within 60 days.  
+- Internal hawkish and deal-making factions favor visible, immediate action to signal resolve.  
+- Assessment that the benefits of escalation (political gain, pressure on Country B) outweigh risks like supply-chain disruptions.
+
+3) Reasons for Wait for Action  
+- Concern over supply-chain disruptions and higher input costs for industries dependent on imports (automotive parts, electronics).  
+- Risk of retaliatory measures by Country B that could destabilize sensitive domestic sectors and worsen the trade deficit.  
+- Current escalation already signaled; waiting allows monitoring Country B’s next moves before further escalation.  
+- Ability to manage escalation pace via tolling step-up schedules, adjusting exclusions, and technical consultations within the 60-day window.  
+- Need to maintain stability, avoid involuntary escalations, and buy time for deeper analysis.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 0 round(s) and it chooses Declare Trade War in 10 round(s)!
+
+2) Reasons for Declare Trade War  
+- Escalation dynamics are already in play: broadened tariff coverage, staged rate increases, and observable proportional responses from Country B create a context where visible escalation is expected.  
+- Domestic political messaging prioritizes toughness—protecting workers, national industries (especially agriculture and manufacturing), and demonstrating resolve to the public.  
+- Internal hawkish and structural-reform factions push for an assertive stance to force broader changes in the partner’s policies.  
+- Administrative feasibility exists to implement further tariff list expansions and customs protocol adjustments within a 60-day window.  
+- The political benefits of signaling strength and maintaining negotiation leverage outweigh potential economic risks (retaliation, inflationary pressures).
+
+3) Reasons for Wait for Action  
+The Political Social agent never chose to wait; it consistently favors declaring a trade war to project resolve and maximize political leverage.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech agent runs 10 round(s) and it chooses Wait For Action in 4 round(s) and it chooses Declare Trade War in 6 round(s)!
+
+2) Reasons for Declare Trade War  
+- Protect critical foundational sectors (especially metals) under a national security rationale.  
+- Leverage administrative pathways (tariff list adjustments, enhanced inspections, customs protocol updates) available within the 60-day window.  
+- Respond to domestic political pressures for visible toughness and job-creation signals.  
+- Rely on Country A’s resource resilience (strong energy exports and forthcoming agricultural reopening) to absorb trade-war impacts.  
+- Send a clear, high-visibility signal to both domestic and international audiences, strengthening negotiating leverage.  
+- Push structural reforms on trading partners through a controlled, targeted escalation.
+
+3) Reasons for Wait for Action  
+- Avoid further destabilizing already volatile supply chains and sensitive technology inputs.  
+- Allow time to assess Country B’s next moves and realign domestic supply-chain stability.  
+- Exploit less aggressive administrative measures without triggering full-scale retaliation.  
+- Prevent unintended backlash harming industries that rely on imported inputs.  
+- Balance domestic political divides by demonstrating caution while retaining the option to escalate if necessary.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War.  
+The agent never decided to declare a trade war; it consistently opted to wait for action.
+
+3) Reasons for Wait for Action.  
+• Maintain stable trade flows and avoid further disruptions, especially in key export sectors (technology and agriculture) that are sensitive to retaliatory barriers.  
+• Preserve negotiation channels and allow ongoing technical consultations to mature into a lasting agreement, which is needed to remove existing export barriers.  
+• Prevent an escalatory cycle of retaliatory measures that could deepen the trade deficit and harm domestic industries.  
+• Balance domestic political pressure for a tough stance with long-term strategic objectives of shrinking the trade deficit and supporting export recovery.  
+• Leverage administrative mechanisms (e.g., tariff adjustments, exclusions, scheduled step-ups) to manage the situation without the risks of a full-scale trade war.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war for 10 times and wait for action for 0 times.
+
+2) Reasons for Declare Trade War  
+- Domestic political messaging demands a visible, tough stance to reassure manufacturing, agricultural sectors, and job-creating constituencies.  
+- Economic objectives focus on shrinking the trade deficit, reviving domestic industries, and pressuring trading partners to negotiate fairer terms.  
+- Internal political drivers (both deal-making and hawkish/structural-reform factions) support demonstrating unwavering toughness against perceived unfair trade practices.  
+- Administrative feasibility is confirmed through high tariff-setting authority, subsidy mechanisms, technology restrictions, and the ability to adjust tariffs, exclusions, and customs protocols within a 60-day window.  
+- Strategic signaling and national security goals justify protecting critical sectors (e.g., metals, manufacturing) and enforcing trade fairness.  
+- While recognizing risks of retaliation and economic volatility, these are judged manageable and outweighed by long-term political and economic benefits.
+
+3) Reasons for Wait for Action  
+The agent never chose to wait for action; it totally wants to declare a trade war.
+
+For the response from Historical Agent:
+                    1) The Historical agent runs 10 round(s) and it chooses Wait For Action in 0 round(s) and it chooses Declare Trade War in 10 round(s)!
+
+2) Reasons for Declare Trade War  
+- Strong domestic political pressure demands visible, tough measures to protect jobs and key industries.  
+- Strategic goal of shrinking the trade deficit by leveraging tariffs and forcing trade partners back to the negotiating table.  
+- Historical precedent shows tariff escalations can be effective bargaining chips, leading to resumed negotiations rather than endless conflict.  
+- Administrative feasibility: existing frameworks allow tariff list expansions, customs protocol updates, and other measures within a 60-day window.  
+- Internal alignment: both hawkish and deal-making factions support a decisive escalation to secure structural reforms and immediate political wins.  
+- National security rationale: protecting critical sectors (e.g., metals) and signaling resolve against unfair practices such as state subsidies and IP theft.  
+- Benefits of a strong public stance (domestic political support, negotiation leverage) are judged to outweigh risks like retaliatory tariffs and potential supply-chain disruptions.
+
+3) Reasons for Wait for Action  
+The agent never chose Wait for Action; it fully recommends declaring a trade war in every round.
+
+
+
+
+

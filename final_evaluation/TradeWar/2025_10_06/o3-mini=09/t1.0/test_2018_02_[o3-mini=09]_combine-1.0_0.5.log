@@ -1,0 +1,94 @@
+The final score is : {'Wait For Action': 0.14285714285714285, 'Declare Trade War': 0.8571428571428571}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war for 3 times and wait for action for 7 times.
+
+2) Reasons for Declare trade war.
+   - To send a clear, decisive signal of toughness both domestically (to appease hawkish factions) and internationally, demonstrating readiness to protect critical sectors under a national-security rationale.
+   - Because administrative capacities allow publication of targeted tariff and non-tariff measure lists, stricter licensing or technology controls, and structured exclusion/waiver programs that can be implemented within a 60-day window.
+   - As a controlled, targeted escalation that balances political credibility and national-security objectives against manageable economic and diplomatic risks.
+
+3) Reasons for Wait for action.
+   - To avoid immediate retaliatory countermeasures from Country B that could disrupt key supply chains, exacerbate inflation, and worsen the trade deficit.
+   - To maintain strategic ambiguity and refine targeted measures by finalizing exclusion/waiver processes, public consultation schedules, and implementation timelines before any overt escalation.
+   - To balance internal political divisions by signaling resolve through measured, non-escalatory steps rather than triggering a full trade war prematurely.
+   - To preserve economic stability and administrative flexibility, allowing Country A to calibrate its response based on further developments and partner reactions.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 0 round(s) and it chooses Declare Trade War in 10 round(s)!
+
+2) Reasons for Declare Trade War  
+- Domestic political sentiment is highly protectionist, with strong pressure from labor, manufacturing, and other constituencies to take visible enforcement measures.  
+- Internal factions (Structural/Hawkish and Deal‐Making) both see benefits: the hawkish wing wants systemic reforms and broad safeguards; the deal‐makers anticipate better bargaining leverage once tough measures are in place.  
+- Declaring trade war sends a clear signal of resolve to both domestic audiences and international partners, enhancing political credibility.  
+- Administrative mechanisms exist to implement targeted tariff and non-tariff measures within the 60-day window, making escalation feasible without undue delay.  
+- The move builds leverage for future negotiations while reinforcing the government’s narrative of defending workers and correcting trade imbalances.  
+
+3) Reasons for Wait for Action  
+The agent never chose to Wait for Action; it consistently favored declaring trade war.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech agent runs 10 round(s) and it chooses Wait for Action in 5 round(s) and it chooses Declare Trade War in 5 round(s).
+
+2) Reasons for Declare Trade War  
+- Aligns with national security goals by securing critical technology and material supply chains.  
+- Responds to internal hawkish faction pressure for visible toughness and deterrence.  
+- Administrative pathways (targeted tariff/non-tariff lists, waivers, consultations) are in place and feasible within a 60-day window.  
+- Protects intellectual property, encourages repatriation of production, and shields upstream industries.  
+- Sends a clear signal to Country B and global markets, pre-empting or countering anticipated retaliatory measures.
+
+3) Reasons for Wait for Action  
+- Avoids destabilizing deeply integrated global supply chains and reduces risk of critical input disruptions.  
+- Mitigates the likelihood of strong retaliatory countermeasures from Country B.  
+- Allows time to expand technical consultations, waiver/exclusion programs, and public comment processes.  
+- Maintains strategic ambiguity and flexibility to refine measures based on stakeholder feedback and evolving circumstances.  
+- Builds on existing broad safeguard measures without prematurely escalating tensions.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war for 7 times and wait for action for 3 times.
+
+2) Reasons for Declare Trade War  
+- Domestic political imperative to send a strong, visible signal and satisfy hawkish factions.  
+- Early safeguard measures are already in place, so escalating with targeted tariffs/non-tariff measures leverages existing policy momentum.  
+- Administrative feasibility: Lists of affected products and waiver processes can be finalized and announced within the 60-day window.  
+- Strategic leverage: A calibrated declaration pressures trade partners, induces concessions, and demonstrates resolve ahead of key political milestones.  
+
+3) Reasons for Wait for Action  
+- High dependencies on electronics, consumer goods, and auto parts create vulnerability to supply-chain disruptions and port bottlenecks.  
+- Structural/deal-making factions favor a cautious approach that preserves long-term supply-chain stability and keeps technical consultations open.  
+- Pre-publishing targeted measure lists and opening waiver/exclusion processes allow signalling toughness without triggering full escalation.  
+- Continuing technical engagement and consultation windows maintains negotiation leverage while minimizing risk of retaliation.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war for 10 times and wait for action for 0 times.
+
+2) Reasons for Declare Trade War  
+- Country A has already initiated early safeguard measures and has the administrative authority (tariff‐setting, non-tariff controls, exclusion processes, export controls, subsidy and sanction mechanisms) to escalate within the 60-day window.  
+- Domestic political messaging demands a visible, tough stance to defend workers and restore industrial strength, satisfying both the hawkish faction (broad protective measures) and the deal-making faction (symbolic high-visibility actions).  
+- Signaling firmness against overcapacity, dumping, and unfair pricing helps correct longstanding trade imbalances and strengthens national security arguments.  
+- Pre-empting Country B’s announced countermeasures preserves bargaining leverage, accelerates negotiations, and may secure favorable purchase commitments or concessions.  
+- A proactive declaration reinforces domestic credibility and deters adversaries, whereas waiting risks consolidation of Country B’s defensive actions and undermines strategic ambiguity.
+
+3) Reasons for Wait for Action  
+The agent never chose to wait; it consistently favors declaring trade war.
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war for 10 times and wait for action for 0 times.
+
+2) Reasons for Declare Trade War  
+   - Persistent friction with major trading partners over industrial goods, metals, and consumer products has never been resolved by limited measures.  
+   - Domestic political pressure and upcoming milestones create a need for high-visibility, tough actions to satisfy the hawkish faction and core constituencies.  
+   - Declaring a trade war aligns with Country A’s strategic ambiguity, signaling willingness to negotiate while enforcing punitive measures.  
+   - Administrative feasibility is confirmed: targeted tariff and non-tariff lists, exclusion/waiver processes, and implementation timelines can be ready within 60 days.  
+   - National security and economic policies justify protecting upstream industries from dumping and overcapacity.  
+   - Maintaining bargaining leverage requires visible enforcement rather than passive waiting, which historically has led to protracted disputes without structural gains.  
+   - Calculated escalation can extract concessions in negotiations despite the risk of retaliatory countermeasures from Country B.
+
+3) Reasons for Wait for Action  
+   The agent totally wants to do Declare Trade War.
+
+
+
+
+

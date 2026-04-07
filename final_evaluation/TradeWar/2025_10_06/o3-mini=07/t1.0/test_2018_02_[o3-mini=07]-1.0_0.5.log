@@ -1,0 +1,17 @@
+1) The country agent decides to declare trade war 10 times and wait for action 0 times.
+
+2) Reasons for Declare Trade War  
+- Overwhelming consensus among Political Social, ResourceTech, TradeNetwork, PolicyTools, and Historical advisors in favor of an aggressive stance.  
+- Need to send a clear signal of toughness to domestic hawkish factions and key political constituencies.  
+- National security rationale: protect critical upstream industries and vital supply chains.  
+- Administrative and technical feasibility to implement targeted tariffs and non-tariff measures within a 60-day window.  
+- Leverage bargaining power and strengthen the government’s negotiation posture against Country B.  
+- Address longstanding unfair trade practices, counter overcapacity and dumping.  
+- Scoring metrics strongly favor escalation (Declare Trade War score ~0.857 vs Wait for Action score ~0.143).  
+- Strategic urgency to assert credibility internationally and deter further adversarial actions.
+
+3) Reasons for Wait for Action  
+The agent never chose to wait for action and consistently opted to declare trade war in all rounds.
+
+
+

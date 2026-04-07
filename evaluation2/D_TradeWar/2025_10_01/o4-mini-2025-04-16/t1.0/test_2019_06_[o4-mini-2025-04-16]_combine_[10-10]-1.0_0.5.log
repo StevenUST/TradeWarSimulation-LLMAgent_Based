@@ -1,0 +1,91 @@
+The final score is : {'Wait For Action': 0.2857142857142857, 'Declare Trade War': 0.7142857142857143}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war for 10 times and wait for action for 0 times.
+
+2) Reasons for Declare Trade War:
+- Negotiations have stalled with no progress on enforcement or structural reforms.
+- Maintaining credible leverage is necessary to press Country B back to the negotiating table.
+- Administratively, we can expand tariff coverage, tighten verification requirements, and broaden technology entity listings within the next 60 days.
+- Potential domestic impacts (higher consumer prices, retaliation) can be mitigated via targeted sector relief and supply-chain diversification support.
+- Expanding technology guardrails aligns with our national security objectives.
+- A calibrated escalation sets clear benchmarks and preserves a path to agreement.
+
+3) Reasons for Wait for Action:
+The agent never chose to wait for action and therefore totally wants to declare trade war.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+The agent never decided to declare a trade war and instead consistently recommends waiting for action.
+
+3) Reasons for Wait for Action  
+- Bilateral negotiations remain stalled with unresolved enforcement and structural issues; impending automatic tariff escalations should be deferred to maintain leverage.  
+- Domestic political pressures are split between hawkish demands for immediate escalation and deal-makers seeking deadline extensions; public concern over rising prices and agricultural distress argues against abrupt measures.  
+- A balanced political message—firm on accountability but supportive of affected workers and firms—avoids deepening economic pain for manufacturers and farmers and reduces the risk of stronger retaliation.  
+- Administrative tools exist to adjust tariff lists, rates, and verification within 60 days; tolling escalation steps preserves options and prevents unintended automatic increases.  
+- Strategic ambiguity—publicly reaffirming deadlines while privately extending deferrals—best secures structural reforms, sustains negotiation leverage, and demonstrates responsible stewardship.  
+- Recommended actions: defer automatic tariff step-ups for 60 days, publish updated verification and reporting guidelines, schedule high-level consultations, and reaffirm firmness alongside expanded support measures for domestic stakeholders.
+
+For the response from ResourceTech Agent:
+                    1) The resource & technology consultant agent decides to declare trade war for 10 times and wait for action for 0 times.
+
+2) Reasons for Declare Trade War  
+- The advanced technology sector is facing growing export restrictions and U.S. firms are stockpiling in anticipation of supply-chain disruptions. Declaring a trade war allows Country A to shore up control over sensitive tech flows and deter further leakage.  
+- Expanding entity listings and tightening export licensing directly advance national security goals by closing third-country loopholes and strengthening procurement guardrails.  
+- These administrative measures (new listings, stricter reporting, enhanced customs checks) can be enacted within the required 60-day window, providing a rapid escalation tool without resorting to blanket tariff hikes.  
+- Although escalation risks higher input costs and volatility, targeted domestic support measures can cushion key sectors, creating a dual approach of security-driven pressure plus relief for vulnerable industries.  
+- A “Wait” strategy would cede momentum to hawkish factions abroad, signal a weakening of resolve, and allow Country B to entrench workarounds. A calibrated escalation maintains leverage, signals toughness, and keeps open the possibility of last-minute structural concessions.
+
+3) Reasons for Wait for Action  
+The agent never opted to wait. It consistently recommends declaring a trade war.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war for 10 times and wait for action for 0 times.
+
+2) Reasons for Declare Trade War  
+- Bilateral negotiations have stalled, with deep disagreements on enforcement and structural provisions.  
+- Existing tariffs and measures are judged insufficient to extract meaningful concessions on IP protection, market access, and purchase commitments.  
+- U.S. supply chains remain exposed to technology‐component bottlenecks and agricultural constraints, and firms are already rerouting shipments to mitigate risks.  
+- Core U.S. trade policy mandates escalation if interim benchmarks are not met, with clear off-ramps tied to verifiable actions.  
+- Administrative feasibility exists to expand Section 301 lists, tighten reporting, and adjust exclusions within 60 days.  
+- Benefit–risk calculus favors escalation: it signals credibility, deters further backsliding by Country B, and pressures for real concessions, while economic costs are considered manageable.
+
+3) Reasons for Wait for Action  
+The agent never chooses to wait; it consistently pushes to declare trade war.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools agent runs 10 round(s) and it chooses Wait For Action in 0 round(s) and it chooses Declare Trade War in 10 round(s)!
+
+2) Reasons for Declare Trade War
+- Negotiations with Country B have clearly stalled, triggering our policy rule to escalate when enforcement and structural commitments falter.
+- We have administrative authority to raise tariffs, expand our entity‐listing, and tighten verification requirements quickly—sending a strong credibility signal without lengthy legislative approval.
+- Domestically, visible escalation reinforces the “accountability is non‐negotiable” narrative and shored up political standing while preparing targeted support for affected industries.
+- On the partner front, calibrated escalation pressures Country B to meet verifiable milestones and can be coordinated with allies to limit circumvention.
+- National security objectives align: adding firms to the Entity List and tightening licensing rules strengthens our leverage independently of commercial talks.
+- The assessed risks of retaliation and short‐term price volatility are acceptable given the central goal of enforcing interim understandings with credible deadlines.
+
+3) The agent totally wants to do Declare Trade War.
+
+For the response from Historical Agent:
+                    1) The Historical agent runs 10 round(s) and it chooses Wait For Action in 0 round(s) and it chooses Declare Trade War in 10 round(s)!
+
+2) Reasons for Declare Trade War:
+- Negotiations have stalled on verification and structural reforms despite existing tariffs and no benchmark progress.  
+- Historical precedent shows tariff escalations effectively bring partners back to the table when deadlines slip.  
+- A key policy goal is enforcing interim understandings with credible deadlines and demonstrating real consequences for missed milestones.  
+- Targeted tariff increases reinforce leverage without causing wholesale market disruption; relief measures can protect affected sectors.  
+- Tightening administrative checks and expanding entity listings in sensitive tech strengthens leverage beyond pure tariffs and addresses national security concerns.  
+- Domestic political messaging demands visible toughness (“accountability is non-negotiable”) alongside worker support programs.  
+- Administrative authorities allow rapid implementation of new rate schedules and expanded lists within 60 days; waiting risks automatic step-ups and undermines credibility.  
+- A calibrated escalation signals resolve, maintains pressure, and preserves off-ramps for last-minute concessions.
+
+3) Reasons for Wait for Action:
+The agent never chose to Wait for Action and is fully advocating to Declare Trade War.
+
+
+
+
+

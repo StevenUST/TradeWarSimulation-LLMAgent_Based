@@ -1,0 +1,13 @@
+- Country A announced targeted additional duties on technology and industrial input lines from Country B; staged implementation is signaled.
+- Country B released a mirror proposed duty schedule on goods from Country A, emphasizing protection of core sectors while keeping dialogue channels intermittently open.
+- Business groups are submitting comments and exploring exclusion procedures; logistics planners warn of potential congestion and inspection delays.
+
+- Authorities can publish revised proposed lists, staging details, and preliminary determinations; open/expand exclusion and waiver programs; set hearing dates and comment deadlines within weeks.
+- Country B can calibrate reciprocal schedules, announce conditional exemptions, and adjust inspection/customs protocols at key ports.
+- Technical channels can outline parameters for targeted concessions and guardrails for critical sectors.
+
+- Time horizon: Actions must be initiable and publicly announceable within 60 days from scenario start.
+- Action constraints:
+  - Declare_Trade_War: Announce escalation (e.g., finalize/add lines to duty schedules; accelerate staging; narrow or suspend exclusions; introduce enhanced inspections) with confirmed procedural feasibility within 60 days.
+  - Wait_For_Action: Avoid new escalatory announcements; instead, extend/expand exclusions, maintain proposed status while opening hearings/comments, publish implementation guidance, and toll effective dates within 60 days. If tolling/deferral is required to prevent automatic step-ups, that counts as taking action; otherwise choose Declare_Trade_War.
+- Feasibility gate: Before deciding, confirm (1) administrative pathways allow list revisions/finalization, exclusion program adjustments, hearing/comment scheduling, and customs protocol changes within 60 days, (2) authorities cover tariff plus customs/inspection levers, and (3) a Wait choice prevents unintended automatic staging from taking effect during the window.

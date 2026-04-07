@@ -1,0 +1,15 @@
+1) The country agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War.  
+The agent never chose to declare trade war; it consistently opts to wait for action.
+
+3) Reasons for Wait for Action.  
+- Economic and trade-network advisors warn that immediate escalation would disrupt supply chains and harm domestic industries.  
+- There is a high risk of triggering severe retaliatory measures from Country B if a trade war is declared.  
+- The aggregated advisor scores strongly favor waiting (≈ 0.714) over declaring war (≈ 0.286).  
+- Waiting preserves negotiation channels and allows the use of administrative tools (tolling step-ups, refining exclusion lists, technical consultations) to manage escalation.  
+- A measured approach protects jobs, contains inflationary and volatility risks, and aligns with long-term trade-deficit reduction goals.  
+- It balances domestic political messaging by demonstrating prudence and maintaining strategic flexibility.
+
+
+

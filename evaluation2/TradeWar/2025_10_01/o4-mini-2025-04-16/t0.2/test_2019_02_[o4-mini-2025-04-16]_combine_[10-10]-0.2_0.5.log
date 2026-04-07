@@ -1,0 +1,94 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War.  
+   The agent never chose to declare a trade war; it consistently recommends waiting.
+
+3) Reasons for Wait for Action.  
+   - Economic balance: Country A runs a sizable trade deficit and low inflation (~1.8%); further tariff escalation risks higher consumer prices, supply‐chain disruptions, and inflationary spillovers.  
+   - Negotiation leverage: Pausing new tariffs tests Country B’s commitment to structural reforms while preserving existing duties as leverage. A measured, milestone‐linked approach (negotiation calendars, enforcement scorecards, relief pilots) maintains pressure without premature escalation.  
+   - National security: Investment screening and export controls can be strengthened internally and quietly, without public tariff hikes.  
+   - Domestic politics: Balances deal‐making moderates (rewarding progress) and hawks (retaining enforcement frameworks) through targeted relief and deferral mechanisms.  
+   - Feasibility & risk management: Administrative authorities can implement exclusions, adjust licensing, launch relief pilots, and formally pause automatic tariff increases within a 60-day window—avoiding unintended escalations while keeping structural talks alive.
+
+For the response from PoliSocial Agent:
+                    1) The political social consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never recommended declaring a trade war; it consistently favored waiting for action.
+
+3) Reasons for Wait for Action  
+   - A temporary de-escalation has been achieved and bilateral talks on structural issues have resumed.  
+   - Purchase commitments are progressing and delivery predictability is improving, while retaliation remains contained.  
+   - Domestic consumer prices are rising and agricultural communities are under strain—further tariff escalation would risk higher inflation and political backlash.  
+   - Trade partners expect verifiable milestones on IP protection and purchase commitments; tying relief to those metrics aligns with deferral conditions.  
+   - Public opinion favors responsible leadership and a fair, enforceable deal, and a pause deters dilution of enforcement credibility.  
+   - Administratively, publishing negotiation calendars, enforcement scorecards, and milestone-linked relief pilots can sustain momentum without triggering automatic escalations.  
+   - This calibrated pause balances the deal-making faction’s demand for measurable pledges and the hawkish faction’s insistence on verification, preserves strategic ambiguity, maintains leverage, and prevents automatic tariff step-ups.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+- Country A’s strengths in energy independence, semiconductor design leadership, and agricultural exports mean it can absorb moderate pressures without escalation.  
+- Existing weaknesses in telecommunications equipment and a current supply-chain adjustment window make new tariffs risky.  
+- Non-tariff measures (export controls, investment screening, targeted administrative checks) can shore up advanced manufacturing choke points without provoking broad retaliation.  
+- Declaring a trade war now would risk semiconductor supply-chain shocks, undermine high-tech manufacturing ramp-ups, and prompt adversary structural reforms that weaken Country A’s leverage.  
+- Waiting while publishing clear negotiation calendars and enforcement scorecards, and piloting milestone-linked relief programs, preserves flexibility, maintains pressure, supports market confidence, and encourages supply-chain diversification and inventory normalization.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never decided to declare a trade war; it consistently opts to wait for action.
+
+3) Reasons for Wait for Action  
+- Avoid disrupting critical electronics supply chains and agricultural export markets.  
+- Test Country B’s willingness to make structural concessions by pausing new tariff escalations.  
+- Maintain credible back-stop measures (“snap-back” authority) to preserve negotiation leverage.  
+- Enhance transparency and track progress: publish 30- and 60-day negotiation calendars and enforcement scorecards.  
+- Provide targeted relief through refined product exclusions, licensing guidance, and milestone-linked pilot relief programs.  
+- Align with partner expectations for verifiable, milestone-based deferrals and balance domestic political pressures.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War.  
+The agent never decided to Declare Trade War; it consistently recommends waiting.
+
+3) Reasons for Wait for Action.  
+- The current de-escalation framework is broadly working, with limited progress on purchase commitments, stabilized inventories, and calmer markets.  
+- A temporary pause allows testing Country B’s structural concessions while preserving backstop tools (tariffs and snap-back authorities).  
+- Supporting sentiment-sensitive sectors and diversifying supply chains without triggering cliff-edge effects aligns with economic objectives.  
+- Measurable, verifiable milestones tied to deferrals satisfy partner expectations and enable transparent verification (through negotiation calendars and enforcement scorecards).  
+- Domestic political messaging benefits from responsible restraint that still holds enforcement instruments in reserve.  
+- National security measures (investment screening, export controls) remain active behind the scenes.  
+- Administratively feasible measures (calendar publication, scorecards, tariff exclusion extensions, milestone-linked relief pilots, deferral of automatic tariff step-ups) can be implemented within a 60-day window while preserving the right to re-escalate if progress stalls.
+
+For the response from Historical Agent:
+                    1) The Historical agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+   The agent never chose to Declare Trade War; it completely favors waiting.
+
+3) Reasons for Wait for Action  
+   • Calibrated pause to test Country B’s willingness to deliver on structural concessions (IP, forced transfer, purchase commitments) while keeping escalation tools in reserve  
+   • Avoid undermining market confidence or provoking retaliation before securing binding verification of reforms  
+   • Maintain public pressure through a clear negotiation calendar and enforcement scorecards  
+   • Extend targeted exclusions or licensing-relief pilots tied to verified purchase milestones to demonstrate flexibility and preserve leverage  
+   • Toll or defer automatic tariff step-ups for 60 days to prevent unintended escalation and preserve snap-back options  
+   • Support domestic industries by reducing near-term uncertainty and aligning with economic policy’s call for supply-chain normalization  
+   • Reinforce national security objectives via non-tariff controls and export-control updates without new tariff hikes  
+   • Align with trade partner expectations for milestone-linked deferrals and verifiable steps  
+   • Uphold domestic messaging of responsible leadership ready to re-escalate if milestones are missed
+
+
+
+
+

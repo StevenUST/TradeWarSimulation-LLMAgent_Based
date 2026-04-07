@@ -1,0 +1,93 @@
+The final score is : {'Wait For Action': 0.5714285714285714, 'Declare Trade War': 0.42857142857142855}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never recommends declaring a trade war; it consistently prefers to wait for action.
+
+3) Reasons for Wait for Action  
+   - Country A has already imposed targeted duties and further escalation risks supply-chain pinch points and higher input costs for downstream sectors.  
+   - Additional tariffs could exacerbate inflation, hamper GDP growth, and unsettle financial markets.  
+   - Waiting preserves administrative levers to expand exclusion and waiver programs, defer tariff step-ups, and set comment periods, buying time for negotiations.  
+   - A calibrated pause aligns with policy goals of “credible, targeted measures” and maintains bargaining flexibility.  
+   - This stance upholds political objectives by showing resolve while minimizing collateral damage and retaining the option to escalate later if needed.
+
+For the response from PoliSocial Agent:
+                    1) The political social consultant agent decides to declare trade war for 5 times and wait for action for 5 times.
+
+2) Reasons for Declare Trade War  
+- Political Imperatives: Midterm dynamics and divided public opinion reward a demonstrable tough stance to satisfy hawkish factions and unions defending strategic industries.  
+- Strategic Alignment: Targeted technology-sector actions align with partner policies and preserve unilateral leverage, while exemptions serve as rewards for cooperative partners.  
+- Domestic Messaging: Framing tariffs as reciprocity and fairness strengthens the narrative of defending jobs and national security.  
+- Risk Mitigation: A two-track exclusion approach (narrow carve-outs for key tech inputs, expanded deferrals for nonstrategic goods) allows escalation without unduly harming sensitive sectors.  
+- Feasibility and Timing: Administrative pathways exist to finalize duties and adjust exclusion criteria within a 60-day window, with accelerated staging for strategic inputs.
+
+3) Reasons for Wait for Action  
+- Economic Safeguards: Deferring the next tariff stage and expanding exclusions prevents immediate cost increases, supply-chain delays, and port congestion.  
+- Public Opinion Balance: While toughness has political value, there is significant domestic anxiety over rising input costs and fallout for manufacturers and agriculture.  
+- Strategic Ambiguity: Delay signals willingness to negotiate, protects key sectors, and maintains the legal pathway to re-escalate if talks stall.  
+- Industry Responsiveness: Scheduling hearings and comment periods demonstrates responsiveness to stakeholders, undercuts criticism from lobbies, and buys time to build broader coalition support.  
+- Administrative Constraints: Tolling or deferring staged increases and issuing guidance is administratively straightforward and preserves future leverage.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   • Avoid immediate escalation that would harm critical high-tech supply chains (semiconductors, aerospace, biotech) and trigger upstream cost shocks and downstream disruptions.  
+   • Leverage the exclusion/waiver program first—broadening eligibility, streamlining procedures, and publishing guidance—to protect genuinely critical inputs without raising additional duties.  
+   • Open comment and hearing periods to gather targeted intelligence on dual-use vulnerabilities and supply-chain dependencies before finalizing new tariff lines.  
+   • Preserve strategic ambiguity and political leverage over Country B by tolling effective dates and delaying automatic tariff increases, thereby avoiding abrupt market shocks.  
+   • Align with national security goals of careful technology screening and with economic policy goals of stabilizing upstream pricing and mitigating downstream cost spikes.  
+   • Utilize existing administrative pathways (revising duty lists, expanding exemptions, setting deadlines) within a 60-day window to refine the strategic framework before any further escalation.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   - Maintain leverage and flexibility by tolling or delaying tariff implementation rather than triggering automatic escalations.
+   - Avoid significant supply‐chain disruptions, inspection delays, port congestion, domestic shortages, and price spikes in key sectors (electronics, auto parts, consumer goods).
+   - Mitigate domestic backlash and inflationary pressures by expanding and streamlining exclusion and waiver programs for critical industries and security allies.
+   - Use procedural adjustments—open hearings, public comment, guidance to customs—to refine duty lists, gather data, and frame actions as fair and reciprocal.
+   - Preserve strategic ambiguity and negotiating power: signal openness to targeted talks while keeping the option to escalate if talks stall.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools agent runs 10 round(s) and it chooses Wait For Action in 3 round(s) and it chooses Declare Trade War in 7 round(s)!
+
+2) Reasons for Declare Trade War  
+- Signals credibility and resolve in negotiations, demonstrating that Country A is serious about “fair and reciprocal” trade.  
+- Aligns with trade‐policy goals by finalizing and accelerating additional duties on strategic technology and industrial inputs.  
+- Bolsters domestic upstream producers through targeted tariffs while managing downstream impacts via limited waivers.  
+- Strengthens negotiating leverage over Country B by withholding exemptions for core tech sectors and fragmenting potential retaliation coalitions.  
+- Supports national security objectives by deterring technology transfer and mapping critical vulnerabilities.  
+- Meets domestic political demands for toughness and protects domestic workers’ interests.  
+
+3) Reasons for Wait for Action  
+- Manages economic and political risk by avoiding sudden input-cost spikes, supply disruptions, and negative market reactions.  
+- Preserves strategic ambiguity and keeps diplomatic channels open, retaining flexibility to escalate if talks stall.  
+- Employs administrative tools (extending exclusion deadlines, tolling automatic staging dates, publishing guidance, holding comment hearings) to buy time and refine implementation.  
+- Upholds the narrative of rule-based enforcement and “fair and reciprocal” trade without provoking immediate adverse economic fallout.  
+- Allows reward of cooperative partners through exemptions, reinforcing alliances and discouraging unified retaliation.
+
+For the response from Historical Agent:
+                    1) The Historical agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) The agent never decided to declare a trade war and totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+- An initial “first-strike” in the form of additional duties has already signaled resolve, so immediate escalation is unnecessary.  
+- Broad or accelerated tariff increases risk supply-chain disruptions, inflation spikes, market volatility, and political pushback from downstream industries.  
+- Delaying implementation through tolling dates and expanding exclusions preserves negotiating leverage and policy ambiguity.  
+- Conditioning waivers and exemptions on concrete cooperation commitments reinforces national security goals without unilateral escalation.  
+- Opening comment periods, hearings, and issuing guidance ensures fairness for businesses and gives U.S. firms time to seek relief.  
+- This approach balances credible pressure with flexibility, maintains market stability and political credibility, and retains the option to escalate if Country B fails to engage substantively.
+
+
+
+
+

@@ -1,0 +1,89 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+The agent never chose to declare a trade war; it consistently prefers to wait for action.
+
+3) Reasons for Wait for Action  
+- Country A faces a sizable trade deficit and heavy reliance on critical imports (pharmaceuticals, medical equipment), making escalation risky.  
+- Ongoing logistics disruptions and supply-chain bottlenecks counsel patience to avoid further complications or cost spikes.  
+- Potential retaliatory tariffs and inflationary pressures from a trade war could harm domestic consumers and businesses.  
+- Maintaining clarity for firms and upholding relief programs aligns with current economic policies without risking unnecessary escalation.  
+- Internal political divisions (deal-making versus structural/hawkish factions) favor a measured approach to preserve cohesion.  
+- A wait-and-see stance allows monitoring of partner compliance, data gathering on early-year demand, and calibration of future strategic moves.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War.  
+The agent never chose to declare a trade war and consistently preferred waiting for action.
+
+3) Reasons for Wait for Action.  
+- Securing supply chains for critical medical equipment without risking further disruptions  
+- Prioritizing public health and economic stability amid an ongoing crisis  
+- Avoiding potential retaliatory measures from trade partners  
+- Aligning with public sentiment focused on health rather than trade escalation  
+- Maintaining verification, monitoring, and incremental implementation of existing agreements  
+- Reflecting the Deal-Making Faction’s preference for gradual relief over aggressive measures  
+- Allowing time to resolve logistical challenges and gather more information for future decisions
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war—it consistently opted to wait for action.
+
+3) Reasons for Wait for Action  
+   - Supply chain complexities and ongoing logistical disruptions make aggressive measures risky.  
+   - Avoiding escalation preserves fragile trade relationships and reduces the likelihood of retaliatory measures.  
+   - Waiting allows Country A to monitor evolving market and security conditions, refine policy frameworks, and issue targeted facilitation or tolerance notices.  
+   - Maintaining clarity and stability for domestic firms supports near-term planning and economic relief efforts.  
+   - A measured approach helps balance competing internal factions (deal-making vs. structural/hawkish) without prematurely inflaming tensions.  
+   - Protecting critical resource and technology sectors (e.g., energy, pharmaceuticals) is better served by restraint than by immediate tariff escalation.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   • Significant logistical challenges and volatile global transport disruptions make supply chains fragile.  
+   • Heavy dependency on imports of essential goods (pharmaceuticals, medical supplies) means a trade war risks severe shortages and higher costs.  
+   • Internal political split (Deal-Making vs Structural/Hawkish factions) favors measured enforcement over abrupt escalation.  
+   • Declaring a trade war could provoke retaliation from partners, further harming Country A’s economic recovery.  
+   • A wait-and-see approach allows Country A to publish implementation updates, adjust tolerance bands, and demonstrate visible enforcement without inflaming tensions.  
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war; it consistently recommended waiting.
+
+3) Reasons for Wait for Action  
+   - Country A faces significant logistics disruptions and needs to maintain predictability and clarity for businesses.  
+   - Ongoing interim commitments and enforcement verification call for careful monitoring rather than escalation.  
+   - Declaring a trade war could trigger retaliation, worsen supply-chain bottlenecks, and raise costs for firms and consumers.  
+   - The available non-escalatory tools (publishing implementation updates, clarifying tolerance bands, targeted licensing or relief measures) better support compliance and economic recovery.  
+   - Internal political factions stress strict verification and a measured approach over aggressive tactics.  
+   - Maintaining the enforcement narrative and international credibility aligns with broader trade and domestic policy goals without provoking further tensions.
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+The historical agent never chose to declare a trade war and instead consistently recommends waiting for action.
+
+3) Reasons for Wait for Action  
+- Early stage of interim agreement implementation: maintaining a stable environment is critical before any escalation.  
+- Logistics disruptions and lingering global-crisis impacts make aggressive measures likely to backfire.  
+- Need to uphold enforcement credibility by monitoring compliance, publishing updates, and providing firms with predictability.  
+- Internal domestic factions are split between relief and verification; waiting helps balance competing demands.  
+- Avoid risking the fragile agreement and potential partner retaliation by keeping escalation tools in reserve.
+
+
+
+
+

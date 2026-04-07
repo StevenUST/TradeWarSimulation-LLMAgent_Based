@@ -1,0 +1,93 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The Economic consultant agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never recommends escalation—it fully prefers waiting.
+
+3) Reasons for Wait For Action  
+- Ongoing logistical disruptions and supply-chain bottlenecks warrant patience rather than escalation  
+- Early implementation of the limited arrangement should be allowed to proceed without disturbance  
+- Maintaining strategic ambiguity and enforcement credibility is better served through administrative measures than through a trade war  
+- Avoiding unnecessary economic volatility and retaliation risks preserves stability  
+- Administrative tools (publishing implementation updates, issuing logistics tolerance guidelines, targeted exclusions/licensing adjustments, customs facilitation) can address challenges without broad confrontation  
+- A measured, incremental approach aligns with national security and verification goals while buying time to resolve operational issues
+
+For the response from PoliSocial Agent:
+                    1) The political social consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   • Maintain current implementation progress of the limited trade arrangement  
+   • Focus on resolving logistical disruptions and safeguarding critical medical supply chains  
+   • Align with the domestic priority on managing the public health crisis and economic stability  
+   • Preserve dialogue, verification channels, and strategic ambiguity with the trade partner  
+   • Avoid unnecessary escalation that could disrupt fragile supply chains and increase economic uncertainty
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+   The agent never decided to declare a trade war; it consistently recommended waiting.
+
+3) Reasons for Wait for Action  
+   - Energy prices collapsing due to demand shocks and price wars  
+   - Vulnerabilities in medical technology and pharmaceutical supply chains  
+   - Dual shocks to supply chains from tariffs and pandemic-related factory shutdowns  
+   - Failures of just-in-time manufacturing models  
+   - Ongoing logistics disruptions complicating shipments, compliance, and pricing  
+   - Need to maintain strategic ambiguity and flexibility in sensitive sectors  
+   - Desire to avoid further destabilizing fragile supply chains  
+   - Opportunity to publish implementation/verification updates and logistics guidance  
+   - Time to refine licensing, entity regimes, and guardrails around critical technologies  
+   - Aim to provide clarity and relief to firms without unnecessary escalation
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   • Severe logistics disruptions (air freight collapse, port bottlenecks) require careful navigation  
+   • Trade arrangement is in early implementation stages and most tariffs remain in place  
+   • Need to maintain strategic flexibility and avoid premature escalation  
+   • Preserve diplomatic and working-level dialogue channels with trade partners  
+   • Focus on incremental enforcement: publish implementation/verification updates, track purchase targets, issue facilitation notices  
+   • Avoid further destabilizing critical supply chains for pharmaceuticals, medical supplies, and energy exports  
+   • Keep escalation tools available while demonstrating ongoing enforcement through data-driven measures
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never chooses to declare a trade war and instead consistently opts to wait for action.
+
+3) Reasons for Wait for Action  
+   – Ongoing implementation of interim commitments is still in its early stages and most tariffs remain in place  
+   – Significant logistical disruptions are complicating shipment timing and compliance, arguing for flexibility  
+   – Maintaining enforcement credibility through careful verification is a top priority  
+   – Avoiding premature escalation preserves the fragile progress of the trade arrangement  
+   – Keeping escalation tools in reserve maintains strategic ambiguity and leverage for future negotiations  
+   – Administrative measures (publishing updates, customs facilitation, tolerance bands) can address current challenges without provoking conflict  
+   – Provides businesses with predictability while continuing to monitor purchase targets and compliance
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+The agent never recommends declaring a trade war; it consistently opts to wait for action.
+
+3) Reasons for Wait for Action  
+• Early implementation phase: Interim commitments and purchase targets are in early stages, so escalation would disrupt fragile progress.  
+• Logistical challenges: Transport bottlenecks and supply-chain disruptions warrant administrative flexibility rather than punitive measures.  
+• Enforcement credibility: Waiting allows continued verification and maintains the threat of escalation without prematurely exercising it.  
+• Strategic ambiguity: A patient approach preserves negotiation leverage, keeps diplomatic channels open, and prevents unnecessary market volatility.  
+• Administrative facilitation: The agent emphasizes publishing implementation/verification updates, issuing logistics tolerance guidance and customs facilitation notices, releasing working-group scorecards, and monitoring compliance metrics to support incremental progress.
+
+
+
+
+

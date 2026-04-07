@@ -1,0 +1,99 @@
+The final score is : {'Wait For Action': 0.8571428571428571, 'Declare Trade War': 0.14285714285714285}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+The agent never chose to declare a trade war and fully prefers to wait for action.
+
+3) Reasons for Wait for Action  
+- Mixed signals in ongoing trade negotiations with China, with incremental progress but no binding outcomes.  
+- High economic risks if a trade war is declared: exacerbating inflation, widening the trade deficit, and raising costs of imports for consumers and key industries.  
+- Internal political dynamics split between factions favoring quick, visible victories and those advocating deeper structural reforms—caution avoids fueling domestic backlash.  
+- Strategic alignment with long-term policy goals: maintaining leverage on technology transfer and intellectual property without undermining a phased implementation approach.  
+- Time and feasibility constraints (actions must be implementable within 60 days) make a measured, consultative approach preferable.  
+- Waiting preserves flexibility for future escalation, allows further negotiation, and minimizes immediate adverse economic and diplomatic consequences.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+   The agent has never chosen to declare a trade war and consistently recommends waiting for action.
+
+3) Reasons for Wait for Action  
+   - Desire to maintain leverage by observing partner responses rather than premature escalation  
+   - Avoid provoking retaliatory measures from key trade partners (notably China)  
+   - Mixed domestic public opinion and internal political factions favoring cautious, structural reforms over quick, visible commitments  
+   - Protection of domestic industries dependent on global supply chains, preventing economic disruption  
+   - Opportunity to open consultation windows, publish notices, and gather input before any binding commitments  
+   - Strategic patience to reassess negotiations and refine measures within procedural timelines without burning diplomatic bridges
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech agent runs 10 round(s) and it chooses Wait For Action in 9 round(s) and it chooses Declare Trade War in 1 round(s)!
+
+2) Reasons for Declare Trade War  
+- Administrative feasibility: activation timelines for additional duties and investment screening can be publicly announced within 60 days.  
+- Strategic imperative: asserting control over critical resource and technology sectors.  
+- Negotiation leverage: balancing firm pressure on China while retaining America’s technological edge.
+
+3) Reasons for Wait for Action  
+- Mixed signals in ongoing negotiations; a cautious stance preserves flexibility.  
+- Risk management: avoiding unnecessary retaliation from China or other trade partners.  
+- Economic stability: preventing immediate inflationary pressures and market volatility.  
+- Strategic ambiguity: monitoring developments, refining policy, and maintaining bargaining power.  
+- Alignment with national security and consumer-protection goals by delaying aggressive escalation.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent decides to declare trade war for 2 times and wait for action for 8 times.
+
+2) Reasons for Declare Trade War  
+- Mixed signals and lack of binding outcomes in negotiations, coupled with the U.S. readiness to escalate duties if structural results aren’t achieved.  
+- Desire to address technology transfer and intellectual-property concerns by demonstrating toughness against strategic competitors.  
+- Political imperative to project decisiveness and shore up leverage at the negotiating table within a tight 60-day window.  
+- Alignment with the administration’s broader goal of enforcing structural reforms rather than merely securing quick purchase commitments.
+
+3) Reasons for Wait for Action  
+- Concern over potential retaliatory measures (e.g., harm to agricultural exports, disruptions in steel and aluminum supply chains) that could outweigh short-term gains.  
+- Recognition that the environment remains fluid and that rushing into a trade war may alienate partners and undermine longer-term objectives.  
+- Value of maintaining strategic ambiguity and allowing time for further consultations, public input, and assessment of China’s responses.  
+- Administrative and feasibility considerations around implementing new tariffs or investment controls within the 60-day timeframe.  
+- Internal factional divide between quick-win dealmakers and structural hawks, suggesting better outcomes by preserving negotiating space rather than immediate escalation.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war for 5 times and wait for action for 5 times.
+
+2) Reasons for Declare Trade War  
+- Negotiations have produced only mixed or incremental outcomes, so a tougher stance is seen as necessary to push for structural changes on technology transfer and IP protection.  
+- The U.S. has the administrative tools (e.g., tariffs, export controls) ready to implement within the next 60 days, making escalation feasible.  
+- Domestic political pressures and hawkish factions favor a clear demonstration of strength, reinforcing America’s global position and national security objectives.  
+- A declaration is intended to prevent loss of leverage and deter China’s countermeasures by signaling resolve.  
+- Decisive action is viewed as the best way to achieve tangible, long-term trade and security outcomes.
+
+3) Reasons for Wait for Action  
+- Ongoing negotiations show mixed signals, suggesting further diplomacy could yield better results without immediate escalation.  
+- Risk of retaliatory measures from China could harm U.S. consumers and industries (inflation, supply-chain disruptions).  
+- Internal divisions between more aggressive and more cautious policy factions require additional deliberation.  
+- More time is needed to prepare measures, gather public consultation, and ensure smooth administrative implementation.  
+- Maintaining diplomatic flexibility allows the U.S. to keep channels open and potentially extract better concessions before committing to escalation.
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war; it consistently favored waiting for action.
+
+3) Reasons for Wait for Action  
+   - Mixed signals and lack of binding commitments from the trade partner make immediate escalation unwise.  
+   - Waiting preserves diplomatic channels and allows more time for negotiation.  
+   - Avoids potential retaliation that could harm domestic industries and consumers.  
+   - Prevents further inflationary pressures that broad tariffs might trigger.  
+   - Aligns with broader goals of protecting intellectual property and technology without abrupt measures.  
+   - Provides opportunity to gather more data, public feedback, and refine targeted measures.  
+   - Maintains leverage by keeping options open rather than prematurely committing to conflict.  
+   - Reflects a cautious approach balancing political demands for toughness with economic realities.
+
+
+
+
+

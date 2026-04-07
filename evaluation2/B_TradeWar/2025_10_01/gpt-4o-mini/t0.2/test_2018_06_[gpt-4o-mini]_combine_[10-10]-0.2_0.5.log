@@ -1,0 +1,91 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war; it consistently opted to wait for action.
+
+3) Reasons for Wait for Action  
+   - Mixed signals in negotiations: progress has been incremental without binding outcomes, so patience preserves leverage.  
+   - Risk of retaliation: Country B is preparing countermeasures, which could trigger a damaging tit-for-tat cycle.  
+   - Significant trade deficit: aggressive measures could worsen the $620 billion deficit and increase inflation.  
+   - Reliance on imports: key sectors (electronics, consumer goods, intermediate inputs) could face higher costs and volatility.  
+   - Protect consumers and R&D: maintaining stable trade relations aligns with policies to cushion consumer impacts and support innovation.  
+   - Political and procedural constraints: a cautious stance allows time for consultations, comment periods, and clear administrative pathways within the 60-day horizon.  
+   - Strategic ambiguity: waiting demonstrates toughness without risking unnecessary escalation, keeping negotiation channels open.
+
+For the response from PoliSocial Agent:
+                    1) The political social consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare trade war.  
+The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for action.  
+- Country A enjoys high political stability and wishes to avoid domestic backlash, especially from agricultural sectors concerned about tariffs.  
+- Public opinion on protectionist measures is mixed, so immediate escalation could erode support.  
+- There is a risk of retaliatory measures from Country B that could harm key import-reliant industries and the broader economy.  
+- Internal divisions between a Deal-Making Faction (favoring quick commitments) and a Structural/Hawkish Faction (favoring comprehensive constraints) call for a balanced, cautious approach.  
+- Procedural constraints require up to 60 days to initiate a trade war, making premature escalation imprudent.  
+- Continued negotiations offer the possibility of securing favorable outcomes without triggering an all-out trade conflict.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for action:
+- Mixed signals in ongoing negotiations, suggesting a cautious stance to preserve leverage.
+- Readiness to impose duties remains on the table, reducing the need for immediate escalation.
+- Country A’s supply‐chain vulnerabilities in critical technologies and metals could be exacerbated by a trade war.
+- Risk of reciprocal measures from Country B that could harm Country A’s economy and drive up inflation.
+- Internal policy divisions require strategic ambiguity rather than premature action.
+- Alignment with economic goals to cushion consumer impacts, support R&D, and promote supply‐chain localization.
+- Alignment with national security goals of controlling sensitive technology without provoking unnecessary conflict.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent never decided to declare a trade war and thus totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+   • Negotiations have produced mixed or incremental signals but no binding outcomes, so immediate escalation is not justified.  
+   • Country B is showing balanced negotiation signals and preparing countermeasures; an aggressive move could provoke retaliation.  
+   • Country A’s economic vulnerabilities—dependence on metal product imports and fragile agricultural exports—could be harmed by a trade war.  
+   • Internal divisions between factions favoring quick commitments versus comprehensive constraints counsel against premature action.  
+   • A measured, patient approach preserves negotiation leverage, keeps diplomatic channels open, and avoids unnecessary escalation.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war and consistently opted to wait for action.
+
+3) Reasons for Wait for Action  
+   Across all rounds, the agent’s key rationale for waiting included:  
+   • Allowing negotiations to continue without escalating tensions  
+   • Avoiding immediate retaliation from Country B and potential harm to global supply chains  
+   • Preventing negative domestic impacts such as inflation or consumer price shocks  
+   • Maintaining strategic ambiguity and internal policy flexibility  
+   • Complying with procedural constraints (60-day notice period) and gathering more information before acting  
+   • Aligning with domestic political considerations to present measures as targeted rather than indiscriminate
+
+For the response from Historical Agent:
+                    1) The Historical agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War.  
+The agent never decided to Declare Trade War and uniformly recommends waiting for action.
+
+3) Reasons for Wait for Action.  
+- Engagement rounds show progress but not binding results, so immediate escalation is premature.  
+- High risk of retaliation from Country B, which could trigger a damaging tit-for-tat trade war.  
+- Economic concerns: potential for higher inflation, consumer-goods price volatility, and disruptions to supply chains.  
+- Internal policy divisions within Country A favor a cautious, strategic approach over hasty measures.  
+- Administrative and procedural constraints (60-day window) make rushed tariff declarations difficult.  
+- Waiting preserves leverage, allows more information gathering, and keeps negotiation channels open.
+
+
+
+
+

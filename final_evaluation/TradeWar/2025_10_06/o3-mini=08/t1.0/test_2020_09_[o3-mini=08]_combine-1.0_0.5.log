@@ -1,0 +1,94 @@
+The final score is : {'Wait For Action': 0.42857142857142855, 'Declare Trade War': 0.5714285714285714}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s).
+
+2) Reasons for Declare Trade War  
+The agent never decided to declare a trade war and instead consistently recommends waiting without action.
+
+3) Reasons for Wait for Action  
+- Avoids escalating tensions that could provoke disproportionate retaliation from Country B.  
+- Seeks to protect key economic sectors (consumer goods, electronics, semiconductors, pharmaceuticals) and prevent further disruptions in fragile supply chains.  
+- Aims to prevent widening the existing trade deficit and avoid negative spillovers for domestic economic recovery.  
+- Leverages existing aggressive measures (sanctions, tech restrictions, labeling/duty adjustments) to signal toughness without formal escalation.  
+- Emphasizes the use of administrative tools—publishing consolidated compliance guidance, sanctions FAQs, origin/labeling rules, and cyber hardening protocols—to maintain pressure while preserving strategic ambiguity.  
+- Maintains flexibility for future escalation if warranted, aligning with long-term national security and economic resilience goals.
+
+For the response from PoliSocial Agent:
+                    1) The political social consultant agent decides to declare trade war for 10 times and wait for action for 0 times.
+
+2) Reasons for Declare Trade War  
+- Domestic pre-election pressures: strong lobbying from manufacturing, agriculture, and retail sectors demanding protection.  
+- Political messaging: framing economic sovereignty and tough enforcement as key election themes.  
+- Hawkish faction support: high-visibility actions bolster the administration’s image of strength.  
+- Enforcement objectives: reinforce adherence to initial agreements and counter perceived “unfair” practices by Country B.  
+- Procedural feasibility: existing sanctions, export controls, and administrative pathways allow escalation within the 60-day window.
+
+3) Reasons for Wait for Action  
+The consultant agent never chose to Wait for Action; it consistently recommends declaring a trade war.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for action:
+- The energy and agricultural sectors are stabilizing, and the technology sector, while booming, faces increasing regulatory and geopolitical scrutiny that could be exacerbated by a trade war.
+- Ongoing pandemic-induced supply chain disruptions call for regional resilience strategies rather than aggressive escalation.
+- Existing measures (sanctions, tighter tech controls) already signal firmness; further escalation risks unnecessary retaliation and supply-chain instability.
+- National security goals prioritize securing supply chains and decoupling critical technologies, which are better served by refined compliance guidance and cyber hardening than by a declared war.
+- Administrative pathways exist to publish consolidated implementation guidance, sanction FAQs, and cyber directives within set timeframes, allowing for measured strengthening of economic defenses without provoking heightened tensions.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+The agent never chose to declare a trade war; it consistently favored waiting for action.
+
+3) Reasons for Wait for Action  
+- Avoids disrupting critical supply chains by relying on a diversified network of suppliers  
+- Mitigates the risk of harsh retaliatory measures that could harm economic recovery  
+- Balances domestic political pressure for toughness with the need for stability  
+- Leverages administrative pathways (publishing compliance guidance, origin/labeling details, sanctions FAQs, updated review schedules) within a 60-day window  
+- Strengthens cybersecurity measures to signal resolve without full escalation  
+- Preserves long-term trade leverage and supports ongoing diversification strategies  
+
+Country A is advised to maintain its current approach—issuing clear guidance and cyber‐hardening directives—rather than declaring an outright trade war.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war 9 times and wait for action 1 time.
+
+2) Reasons for Declare Trade War  
+- Country A already has extensive measures in place (sanctions on financial institutions, tighter tech rules, labeling/origin adjustments) and further escalation leverages these tools within the allowed 60-day window.  
+- Domestic political messaging and pressure from hawkish factions demand a visible, tough stance to reinforce the narrative of “recovery powered by tough trade deals” and economic sovereignty.  
+- High tariff-setting ability, selective sanction mechanisms, and export controls provide effective means to escalate without losing control, exerting maximum pressure on Country B to comply with agreements.  
+- Strategic goals around national security, technology decoupling, and supply-chain resilience align with a more aggressive trade posture.  
+- A public declaration of trade war reinforces leverage over Country B, bolsters domestic political support, and signals commitment both internally and internationally.
+
+3) Reasons for Wait for Action  
+- Further escalation at this juncture risks destabilizing Country A’s economic recovery and could provoke retaliatory measures that harm newly reshored supply chains.  
+- The postponed phase-agreement review offers an opportunity to consolidate gains through technical guidance, cyber-hardening measures, and administrative steps rather than an overt declaration.  
+- Waiting maintains strategic leverage, allows time to prepare for any retaliation, and balances domestic demands for toughness with the imperative to sustain economic stability.
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war for 6 times and wait for action for 4 times.
+
+2) Reasons for Declare Trade War
+- Domestic political messaging and internal hawkish factions favor high-visibility measures (“recovery powered by tough trade deals”) to bolster legitimacy.
+- Existing sanctions, labeling/origin controls, technology export restrictions, and cyber-hardening are in place, making further escalation administratively feasible within a 60-day window.
+- A formal declaration is seen as the strongest signal to compel Country B to comply, shorten their lag in commitments, and maintain leverage in negotiations.
+- Aligns with national security goals of securing supply chains and driving technological decoupling from strategic competitors.
+- Demonstrable toughness is believed to rally domestic support and reinforce the impression of decisive leadership, outweighing moderate retaliation risks.
+
+3) Reasons for Wait for Action
+- Avoids unnecessary escalation that could trigger strong retaliatory measures, supply-chain disruptions, or economic shocks.
+- Current measures already underway (sanctions, tech rules, cybersecurity directives) can be consolidated and enforced through guidance without a formal trade-war declaration.
+- Waiting allows for publishing consolidated compliance guidance, setting review calendars, and fine-tuning enforcement, minimizing unintended automatic step-ups.
+- Balances divided internal factions by pursuing a measured approach that stabilizes economic recovery and maintains diplomatic flexibility.
+- Prevents over-escalation, preserves strategic leverage for future tougher measures when conditions warrant, and supports gradual, controlled enforcement.
+
+
+
+
+

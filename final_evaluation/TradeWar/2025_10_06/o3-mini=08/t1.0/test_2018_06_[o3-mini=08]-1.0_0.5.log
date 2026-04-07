@@ -1,0 +1,14 @@
+1) The country agent decides to declare trade war for 10 times and wait for action for 0 times.
+
+2) Reasons for Declare Trade War
+- Hawkish advisors (Political Social, PolicyTools, Historical) stress the need to display toughness to protect innovative industries, secure technology transfer, and enforce intellectual property rights.
+- Administrative tools (tariff adjustments, export controls, investment screening) are in place and can be deployed within the 60-day window for a calibrated escalation.
+- Advisory scoring consistently tilts toward escalation (average Declare Trade War score ~0.5714 vs. Wait for Action ~0.4286).
+- Domestic political messaging demands a visible, decisive move to demonstrate resolve.
+- A targeted declaration is viewed as the best way to leverage long-term strategic and national security objectives while managing short-term economic risks.
+
+3) Reasons for Wait for Action
+The agent never chose to wait for action; it totally wants to do Declare Trade War.
+
+
+

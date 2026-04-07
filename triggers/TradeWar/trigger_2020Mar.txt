@@ -1,0 +1,13 @@
+- Early implementation of a limited arrangement proceeds while most tariffs remain; purchase targets are being tracked.
+- Exogenous logistics disruptions (transport bottlenecks, capacity imbalances) complicate shipment timing, compliance, and pricing.
+- Firms prioritize critical SKUs, extend lead times, adjust safety stocks, and renegotiate incoterms amid elevated landed-cost volatility.
+
+- Agencies can publish implementation and verification updates, tolerance bands for delivery slippage due to logistics constraints, and targeted exclusion/licensing guidance for critical goods; issue customs facilitation notices (e.g., temporary valuation/inspection flexibilities consistent with law) to smooth re-routing.
+- Joint working groups can release scorecards on purchase/enforcement metrics alongside logistics impact addenda and revised review calendars.
+- Country B can pace purchases with documented logistics justifications and provide administrative facilitation for priority categories; partners maintain redundancy build-outs.
+
+- Time horizon: Actions must be initiable and publicly announceable within 60 days from scenario start.
+- Action constraints:
+  - Declare_Trade_War: Announce renewed escalation (e.g., activate rate increases; expand lists; narrow or terminate exclusions; add targeted administrative checks) with confirmed procedural feasibility within 60 days.
+  - Wait_For_Action: Avoid new escalatory announcements; instead, publish implementation/verification updates, logistics tolerance bands, facilitation notices, and targeted exclusion/licensing adjustments within 60 days. If tolling/deferral is required to prevent automatic step-ups, that counts as taking action; otherwise choose Declare_Trade_War.
+- Feasibility gate: Before deciding, confirm (1) administrative pathways allow publication of scorecards, facilitation/tolerance guidance, exclusion/licensing adjustments, and re-escalation notices within 60 days, (2) authorities cover tariff, customs, and monitoring/enforcement levers, and (3) a Wait choice prevents unintended automatic increases during the window.

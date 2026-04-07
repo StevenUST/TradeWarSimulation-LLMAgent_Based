@@ -1,0 +1,32 @@
+# Environment variables
+.env
+
+# Claude Code
+.claude/
+
+# Local test files
+aitest.py
+*.pdf
+*.zip
+lasso_path_leukemia.png
+run2.sh
+run3.sh
+killpid.sh
+download.sh
+prompttest.py
+prompttest2.py
+
+
+# Old evaluation data
+evaluation/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Output files
+*.out
+nohup.out
+
+# Zone identifiers (Windows/WSL)
+*:Zone.Identifier

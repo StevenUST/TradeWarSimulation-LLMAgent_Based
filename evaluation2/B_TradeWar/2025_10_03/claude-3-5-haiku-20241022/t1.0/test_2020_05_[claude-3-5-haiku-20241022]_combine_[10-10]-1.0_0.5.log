@@ -1,0 +1,95 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The Economic agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never decided to Declare Trade War; it consistently opted to Wait for Action.
+
+3) Reasons for Wait for Action  
+- Severe economic contraction (GDP forecast down 30–40%), collapsing exports and imports, and a large trade deficit make escalation too risky.  
+- Declaring a trade war could further destabilize fragile supply chains (medical supplies, electronics, energy, aerospace, agriculture).  
+- Waiting preserves strategic flexibility and maintains existing trade commitment frameworks.  
+- It allows time to stabilize domestic economic conditions and support critical industries.  
+- Keeps diplomatic and trade negotiation channels open and projects competence in crisis management.  
+- Provides breathing room to publish compliance scorecards, clarify metrics and timelines, issue conditional exclusions/licensing guidance, and set corrective milestones.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+- Avoid further economic destabilization amid 14.7% unemployment and fragile recovery  
+- Maintain flexibility in trade negotiations and preserve strategic ambiguity  
+- Protect critical medical and food supply chains from disruption  
+- Align with domestic political messaging of resilience, accountability, and community protection  
+- Allow time for technical teams to publish compliance scorecards, clarify metrics and timelines, and set corrective milestones  
+- Prevent escalatory measures that could exacerbate economic and social pressures during the crisis
+
+For the response from ResourceTech Agent:
+                    1) The resource technology consultant agent decides to declare trade war for 1 time and wait for action for 9 times.
+
+2) Reasons for Declare Trade War  
+- Accelerate domestic production of essential goods  
+- Enhance overall supply-chain resilience in critical sectors (energy, medical, biotech, electronics)  
+- Address urgent technology and resource vulnerabilities by signaling strategic decoupling  
+- Create urgency for reshoring key inputs and expanding strategic stockpiles  
+- Provide a clear framework for mobilizing domestic capabilities to mitigate supply-chain risks  
+
+3) Reasons for Wait for Action  
+- Prioritize strengthening domestic production capacity and mapping critical supply chains before escalation  
+- Avoid immediate trade escalation that could further disrupt fragile energy and medical supply chains  
+- Preserve strategic flexibility and economic stability during a period of supply-chain volatility  
+- Use the 60-day window to publish compliance scorecards, clarify metrics and timelines, and set corrective milestones  
+- Maintain strategic ambiguity, allowing technical teams to develop domestic resilience strategies without provoking retaliation
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War.  
+The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action.  
+- Preserve stability of fragile trade networks, especially critical medical and food supply chains  
+- Avoid unnecessary escalation or retaliation that could further disrupt imports of PPE, pharmaceuticals, energy, and agricultural goods  
+- Maintain strategic flexibility and ambiguity amid competing internal factions (deal-makers vs. hawks)  
+- Project competence in crisis management by favoring collaboration over confrontation  
+- Allow time for joint technical teams to release compliance scorecards and define corrective actions  
+- Clarify metrics and timelines, issue conditional exclusions/licensing guidance, and set corrective milestones  
+- Sustain existing trade commitments while addressing domestic disruptions without triggering automatic tariff increases or supply-chain shocks
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War.  
+   The agent never chose to declare a trade war; it consistently prefers to wait for action.
+
+3) Reasons for Wait for Action.  
+   - Preserve ongoing trade dialogue and avoid sudden escalations  
+   - Maintain flexibility and strategic ambiguity in responding to partner performance  
+   - Protect critical supply chains (medical, food, crisis-response goods) from disruption  
+   - Avoid retaliation and further economic volatility  
+   - Allow time for technical assessments, compliance scorecards, and collaborative timeline adjustments  
+   - Support domestic crisis-management objectives and economic resilience  
+   - Retain administrative and negotiation options for future targeted interventions
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   - Avoid escalating tensions during a fragile economic recovery  
+   - Maintain and reinforce existing trade commitment frameworks  
+   - Preserve strategic flexibility and optionality for future policy adjustments  
+   - Protect critical supply chains (medical, food, electronics) from disruption  
+   - Project competence in crisis management through transparency and accountability  
+   - Use administrative tools (publish compliance scorecards, clarify metrics/timelines, issue conditional exclusions/licensing guidance, set corrective milestones) to apply pressure without open conflict  
+
+
+
+
+

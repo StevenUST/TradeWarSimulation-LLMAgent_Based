@@ -1,0 +1,94 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+The agent never chose to declare a trade war and consistently recommended waiting for action.
+
+3) Reasons for Wait for Action  
+- Ongoing logistics disruptions suggest escalation would be counterproductive  
+- The limited trade arrangement is in an early implementation stage and needs time to stabilize  
+- Maintaining strategic ambiguity preserves diplomatic flexibility and leverage  
+- Allows continued verification of purchase targets and enforcement of commitments  
+- Avoids unnecessary economic volatility and potential retaliation  
+- Balances internal factions by demonstrating enforcement credibility without immediate escalation  
+- Provides opportunity to publish implementation updates, scorecards, and facilitation notices  
+- Supports administrative coordination and targeted licensing or exclusion adjustments
+
+For the response from PoliSocial Agent:
+                    1) The Political Social consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   • Prioritize public health crisis response and economic stability  
+   • Avoid disrupting critical medical supply chains during logistics challenges  
+   • Maintain working-level dialogue and strategic ambiguity without immediate escalation  
+   • Continue monitoring and verification of Phase One deal implementation  
+   • Preserve escalation tools for potential future use while allowing flexibility  
+   • Align with domestic political messaging of measured, data-driven enforcement
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+The agent never opts to declare a trade war and instead consistently favors waiting for action.
+
+3) Reasons for Wait for Action  
+- Protect fragile supply chains in critical sectors (medical technology, pharmaceuticals, energy) from further disruption  
+- Avoid exacerbating collapsing energy prices and logistics bottlenecks caused by tariffs and pandemic-related shutdowns  
+- Allow time to publish implementation updates, refine licensing/entity regimes, and facilitate customs procedures  
+- Provide firms with clarity, predictability, and relief programs to adjust inventories and lead times  
+- Maintain strategic ambiguity and flexibility, preserving enforcement leverage without immediate escalation  
+- Stabilize resource and technology landscapes before considering any aggressive measures
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never recommended declaring a trade war; it consistently favored waiting.
+
+3) Reasons for Wait for Action  
+- Severe logistics disruptions (air freight capacity collapse, port bottlenecks) make escalation risky  
+- Critical dependencies in pharmaceuticals, medical supplies, and energy exports require supply‐chain stability  
+- Maintaining enforcement credibility through verification and interim commitments without abrupt rollback  
+- Preserving strategic flexibility and ambiguity while keeping escalation tools on the table  
+- Continuing to track purchase targets and IP progress before taking harsher measures  
+- Emphasis on publishing implementation and verification updates, issuing customs facilitation notices, providing logistics tolerance guidance, and establishing working‐level communication channels  
+- Avoiding unnecessary economic disruption and protecting fragile trade networks during a period of complex external challenges
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never recommended a trade-war escalation. It consistently favored waiting.
+
+3) Reasons for Wait for Action  
+   - Early implementation stage of interim trade commitments; full verification still pending  
+   - Significant logistics and supply-chain disruptions require flexibility rather than confrontation  
+   - Preserving diplomatic and enforcement leverage without closing off dialogue channels  
+   - Providing clarity and predictability to domestic businesses while monitoring compliance  
+   - Maintaining a strong enforcement narrative and keeping escalation tools ready for the future  
+   - Using administrative measures (implementation scorecards, tolerance bands, licensing guidance) to signal seriousness without triggering market turmoil
+
+For the response from Historical Agent:
+                    1) The Historical agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never decided to declare a trade war and instead consistently opted to wait for action.
+
+3) Reasons for Wait for Action  
+- Maintain enforcement credibility and demonstrate ongoing commitment to existing trade arrangements  
+- Continue monitoring implementation progress and gather more data on purchase targets  
+- Avoid premature escalation that could disrupt fragile implementation and logistics  
+- Provide clarity and predictability for domestic businesses navigating complex supply chains  
+- Keep diplomatic and administrative escalation tools ready for future use  
+- Leverage administrative measures (scorecards, tolerance guidance, licensing adjustments) rather than aggressive measures  
+- Balance internal political factions by preserving strategic ambiguity and flexibility
+
+
+
+
+

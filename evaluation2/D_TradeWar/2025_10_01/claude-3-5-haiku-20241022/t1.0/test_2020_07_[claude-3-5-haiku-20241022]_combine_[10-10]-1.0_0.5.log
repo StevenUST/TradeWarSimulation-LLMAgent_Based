@@ -1,0 +1,103 @@
+The final score is : {'Wait For Action': 0.8571428571428571, 'Declare Trade War': 0.14285714285714285}
+
+
+For the response from Economic Agent:
+                    For Country A:
+
+1) The Economic agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s).
+
+2) Reasons for Declare Trade War  
+The agent never chose to Declare Trade War and consistently recommends waiting.
+
+3) Reasons for Wait for Action  
+- Economic fragility: post-crash GDP recovery is tenuous, trade volumes are depressed (–$400 B deficit), and inflation is low (~0.6%).  
+- Risk avoidance: declaring a trade war could disrupt critical supply chains, harm domestic recovery, and invite retaliation.  
+- Strategic flexibility: waiting preserves existing trade commitments and administrative pathways, maintains strategic ambiguity, and keeps diplomatic and technical cooperation channels open.  
+- Domestic resilience: allows time for firms to strengthen supply chains (dual sourcing, stockpiling) and for the government to build onshoring and capacity initiatives.  
+- Policy alignment: aligns with the deal-making faction’s preference for measured, non-escalatory approaches while keeping future escalation options available.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social consultant agent runs 10 round(s) and it chooses Wait for Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+• Preserve fragile economic recovery momentum and support domestic job creation  
+• Avoid unnecessary escalation or disruption to critical medical and food supply chains  
+• Maintain strategic flexibility and ambiguity for future policy adjustments  
+• Keep technical cooperation channels and dialogue open, including publishing compliance guidance and administrative notices  
+• Prevent potential retaliation from trade partners  
+• Align with domestic political messaging of resilience, accountability, and health security  
+• Provide time for internal policy alignment and more targeted future interventions
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech agent runs 10 round(s) and it chooses Wait For Action in 2 round(s) and it chooses Declare Trade War in 8 round(s)!
+
+2) Reasons for Declare Trade War:
+   - Protect and maintain semiconductor and biotech technological dominance as critical national security issues  
+   - Support and accelerate government-incentivized reshoring and onshoring of tech and medical manufacturing  
+   - Demonstrate political toughness and satisfy hawkish internal factions pushing for strategic decoupling  
+   - Leverage administrative and non-tariff measures (technology and investment restrictions, expanded control lists) to reduce strategic vulnerabilities  
+   - Signal resolve in technology competition and create leverage for future negotiations  
+   - Align with national security goals: expand strategic stockpiles, prioritize supply-chain mapping, strengthen domestic capacity  
+
+3) Reasons for Wait For Action:
+   - Preserve and maintain low-momentum technical cooperation channels  
+   - Avoid immediate disruption to critical semiconductor and biotech supply chains  
+   - Allow continued domestic capacity building and supply-chain resilience efforts  
+   - Maintain strategic ambiguity and flexibility for future interventions  
+   - Prevent unnecessary economic fallout while mapping and strengthening internal manufacturing capabilities
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+- Preserve and maintain technical communication channels with trade partners  
+- Allow time for firms to continue resilience strategies (dual sourcing, inventory buffers)  
+- Avoid unnecessary escalation that could disrupt critical medical, food, and other supply chains  
+- Maintain strategic ambiguity and flexibility for future policy adjustments  
+- Align with the goal of sustaining existing commitment frameworks and enforcement architecture  
+- Project competence in crisis management and steady economic stewardship  
+- Provide breathing room to develop targeted interventions and compliance guidance  
+- Prevent triggering automatic or retaliatory trade escalations
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never opted to declare a trade war and instead consistently recommended waiting for action.
+
+3) Reasons for Wait for Action  
+   Across all rounds, the agent’s key reasoning included:  
+   • Maintain and preserve existing technical cooperation channels with trade partners  
+   • Avoid unnecessary escalation that could disrupt critical supply chains (especially medical and food supplies)  
+   • Preserve strategic flexibility and ambiguity for future targeted interventions  
+   • Support domestic resilience goals by allowing time to strengthen supply chains and manufacturing capacity  
+   • Align with national security and political messaging emphasizing resilience, accountability, and measured responses  
+   • Provide space and lead time to publish compliance guidance, adjust licensing pathways, issue administrative notices, and map supply chains before taking any harsher measures
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+   • Maintain current enforcement architecture while avoiding escalatory measures  
+   • Preserve and leverage technical cooperation channels with low-momentum partners  
+   • Publish compliance guidance, explore licensing pathways, and provide administrative support  
+   • Protect and stabilize critical supply chains (medical, food, and strategic goods)  
+   • Project competence in crisis management and demonstrate visible but measured trade enforcement  
+   • Preserve strategic flexibility for future negotiations and avoid premature escalation  
+   • Balance domestic resilience goals with bilateral trade commitments  
+   • Allow time for ongoing economic recovery and resilience strategies (dual sourcing, inventory buffers)  
+   • Maintain strategic ambiguity between deal-making flexibility and structural pressure  
+   • Avoid actions that could trigger retaliatory disruptions or unnecessary economic uncertainty
+
+
+
+
+

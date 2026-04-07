@@ -1,0 +1,83 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The Economic agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+   The agent never opted to declare a trade war and consistently recommends waiting.
+
+3) Reasons for Wait for Action  
+   - An interim limited arrangement with Country B is already in place, featuring quantified purchase commitments, enforcement mechanisms, working groups, verification metrics, and structured review checkpoints.  
+   - Declaring a trade war now could disrupt supply chains, invite retaliatory measures, raise uncertainty premiums, and trigger inflationary pressures that outweigh any short-term political gains.  
+   - Country A’s large GDP and robust trade volume make stability and predictability more valuable than immediate escalation.  
+   - Existing administrative tools (implementation guidance, scorecards, corrective pathways) allow enforcement of commitments without full escalation.  
+   - A cautious approach preserves long-term economic and national security interests, maintains investor confidence, and keeps leverage for future structural measures.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never decided to Declare Trade War; it fully prefers to Wait for Action.
+
+3) Reasons for Wait for Action  
+- Country A has just secured a limited trade arrangement with Country B, complete with quantified purchase commitments, enforcement mechanisms, working groups, and monitoring schedules.  
+- Administrative tools (implementation handbooks, verification scorecards, periodic review calendars) allow continuous oversight without overt escalation.  
+- Domestic political messaging demands visible toughness but equally values stability; waiting balances these by showcasing enforcement without risking a backlash.  
+- Declaring a trade war could undermine the current agreement, provoke retaliation, disrupt key industries, and increase economic uncertainty.  
+- A cautious, measured approach preserves leverage, maintains strategic ambiguity, and aligns with both deal-making and hawkish factions’ interests.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   • Avoid disrupting highly integrated global supply chains in energy, agriculture, and advanced technology sectors  
+   • Prevent triggering retaliatory measures that could harm economic stability and export competitiveness  
+   • Leverage existing limited arrangement with Country B—quantified commitments, enforcement mechanisms, working groups—through administrative tools rather than escalation  
+   • Use targeted measures (publication of implementation handbooks, verification metrics, licensing adjustments) to tighten controls on sensitive technologies without broad tariff increases  
+   • Reduce uncertainty premiums for investment and exports by maintaining market stability  
+   • Preserve strategic leverage and keep options open for future negotiations without unnecessary escalation
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never chose to declare a trade war and thus totally prefers to wait for action.
+
+3) Reasons for Wait for Action  
+- Country A already has a limited, enforceable interim arrangement with Country B (quantified purchase commitments, enforcement mechanisms, working groups) that provides stability without escalation.  
+- Declaring a trade war risks disrupting critical supply chains (electronics, auto parts, agriculture) and provoking retaliation from Country B and other key trading partners.  
+- Available administrative tools (publishing verification metrics, scorecards, implementation handbooks, targeted licensing or exclusion adjustments) allow meaningful oversight within a 60-day window.  
+- A cautious approach preserves leverage for future phases while demonstrating visible enforcement, satisfying both deal-making and structural/hawkish internal factions.  
+- Maintaining predictable trade flows aligns with Country A’s broader network dependencies and avoids unnecessary economic and political risks.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   - The interim framework with Country B includes quantified purchase commitments, enforcement mechanisms, and partial tariff relief, demonstrating progress without further escalation.  
+   - Maintaining the current arrangement reduces economic uncertainty, avoids provoking retaliation, and preserves supply-chain stability.  
+   - Administrative tools (publication of implementation guidance, verification scorecards, review calendars) provide visible enforcement and oversight without a new tariff shock.  
+   - This approach satisfies domestic hawks by retaining snapback mechanisms and appeases deal-makers by showing measurable compliance.  
+   - It preserves leverage for future escalation if Country B fails to meet its commitments.
+
+For the response from Historical Agent:
+                    1) The Historical agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+- The interim arrangement with Country B provides quantifiable purchase commitments, enforcement mechanisms, and partial tariff relief, delivering immediate economic benefits while keeping leverage for future enforcement.
+- Declaring a trade war now could unsettle the existing framework, provoke retaliation, and introduce unnecessary market volatility.
+- Maintaining oversight through scorecards, implementation guidance, and review calendars showcases toughness without escalating tensions.
+- Administrative feasibility allows Country A to publish verification metrics and guidance within 60 days, reinforcing the credibility of the interim agreement.
+- This measured approach aligns with trade policy goals, economic stability, national security priorities, and domestic political messaging, while preserving the option to escalate later if compliance issues arise.
+
+
+
+
+

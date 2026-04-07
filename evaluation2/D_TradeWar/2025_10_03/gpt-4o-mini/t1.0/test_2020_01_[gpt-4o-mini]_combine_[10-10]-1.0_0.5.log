@@ -1,0 +1,91 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The Economic agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+   The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+   - Maintain the fragile stabilization achieved through recent limited arrangements with Country B (quantified purchase commitments and enforcement mechanisms)  
+   - Avoid escalating tensions that could trigger retaliation from Country B or other trade partners, potentially harming U.S. businesses and worsening the trade deficit  
+   - Reduce economic uncertainty to support investment, exports, and steady growth  
+   - Allow time to monitor and enforce compliance with existing agreements before considering further measures  
+   - Balance competing internal factions by demonstrating visible oversight without provoking conflict  
+   - Prevent automatic or unintended tariff increases that could disrupt supply chains and domestic industries  
+   - Align with the goal of achieving enforceable commitments and demonstrating the effectiveness of pressure strategies through structured agreements rather than open conflict
+
+For the response from PoliSocial Agent:
+                    1) The political social consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war—it fully prefers waiting.
+
+3) Reasons for Wait for Action  
+   - A recent limited agreement with Country B provides a foundation for market access and de-escalation.  
+   - High political stability and divided public sentiment favor vigilance over aggressive measures.  
+   - Internal factions are split between quick visible outcomes and long-term enforcement; waiting balances both.  
+   - Declaring a trade war risks retaliatory measures, disrupts existing negotiations, harms domestic industries, and could erode public support.  
+   - Waiting allows focus on implementation: publishing guidance, verification metrics, and enforcement calendars to monitor compliance.  
+   - A non-escalatory stance preserves diplomatic leverage, maintains partnerships, and demonstrates commitment to existing agreements.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war and instead consistently opted to wait for action.
+
+3) Reasons for Wait for Action  
+   - There is already a limited arrangement with Country B featuring purchase commitments and enforcement mechanisms, and declaring a trade war could undermine this fragile stabilization.  
+   - Most tariffs remain in place and firms are still recalibrating their supply chains and pricing; further escalation would increase uncertainty and risk retaliation.  
+   - A wait-and-see approach allows for continued monitoring, publication of implementation guidelines, verification scorecards, and gradual enforcement without disrupting markets.  
+   - Maintaining stability aligns with national security goals (especially controls around sensitive technologies) and economic policies aimed at reducing uncertainty to support investment and exports.  
+   - Internal political dynamics—balancing a Deal-Making Faction and a Structural/Hawkish Faction—favor demonstrating oversight and accountability over aggressive measures.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   - To consolidate and enforce the recent limited arrangement with Country B rather than jeopardize progress through escalation.
+   - To implement and publish monitoring and verification frameworks (metrics, guidelines, scorecards) within the allowed timeframe.
+   - To maintain leverage and flexibility for future negotiations, avoiding irreversible commitments that could provoke retaliation.
+   - To allow domestic firms and trading partners time to adjust, preventing supply-chain disruptions or automatic tariff triggers.
+   - To balance internal political factions by demonstrating effective trade enforcement without aggressive measures.
+   - To preserve stability, political capital, and positive trade relations with other partners while preparing for potential future actions.
+
+For the response from PolicyTools Agent:
+                    1) The economic consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War.  
+   The agent never decided to declare a trade war and instead uniformly recommended waiting.
+
+3) Reasons for Wait for Action.  
+   - Preserve and consolidate the interim trade framework already negotiated with Country B.  
+   - Allow time to implement enforcement mechanisms, publish guidelines, verification metrics, and review calendars.  
+   - Gather more data on compliance before considering escalation.  
+   - Maintain leverage and the option to re-escalate if Country B fails to meet its commitments.  
+   - Avoid unnecessary market uncertainty and potential retaliatory actions that could harm domestic industries.  
+   - Support political messaging of toughness through ongoing oversight rather than immediate tariff escalation.
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never recommended declaring a trade war and consistently opted to wait for action.
+
+3) Reasons for Wait for Action  
+   - To allow the interim framework with Country B to be effectively implemented and enforced.  
+   - To avoid unnecessary escalation and potential retaliatory measures that could harm domestic industries.  
+   - To maintain leverage for future negotiations by preserving strategic ambiguity.  
+   - To build credibility through publishing implementation guidance and verification metrics.  
+   - To reduce economic uncertainty and give businesses time to adjust to the new trade conditions.  
+   - To align with domestic political messaging that emphasizes toughness balanced with measured enforcement.  
+   - To stabilize ongoing negotiations and demonstrate commitment to existing agreements without provoking conflict.
+
+
+
+
+

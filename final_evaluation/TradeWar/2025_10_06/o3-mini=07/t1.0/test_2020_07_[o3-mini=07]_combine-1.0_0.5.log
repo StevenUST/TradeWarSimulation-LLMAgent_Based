@@ -1,0 +1,89 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The Economic agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+- Avoid triggering retaliatory measures that could worsen the trade deficit and depress exports.  
+- Protect fragile economic recovery by maintaining stability in critical supply chains.  
+- Domestic priorities emphasize resilience through administrative tools (compliance guidance, licensing pathways, non-tariff notices) rather than full escalation.  
+- A measured approach aligns better with long-term economic, trade, and national security objectives, balancing domestic political pressures without jeopardizing stability.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 6 round(s) and it chooses Declare Trade War in 4 round(s)!
+
+2) Reasons for Declare Trade War  
+- Domestic political incentives and hawkish faction pressures favor a visible show of toughness to enforce large-scale purchase commitments.  
+- A declaration sends a robust signal of resolve to both domestic audiences (anxious about jobs and health security) and international partners.  
+- Administrative pathways (tariff and non-tariff levers, 60-day window) are in place to implement escalation quickly and demonstrably.  
+- Political expedience during an election-sensitive period demands a high-visibility stance to reassure constituencies and reinforce government credibility.  
+
+3) Reasons for Wait For Action  
+- Risk of disrupting critical supply chains (health, food) and triggering economic fallout or retaliatory measures from trade partners.  
+- Preference for measured administrative steps (compliance guidance, licensing clarifications) that signal enforcement without full escalation.  
+- Maintaining open technical channels and dialogue aligns better with long-term resilience and reconstruction goals.  
+- Balancing internal deal-making and hawkish factions suggests that avoiding immediate escalation reduces domestic anxiety and preserves flexibility.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s).
+
+2) Reasons for Declare Trade War  
+The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+- Domestic capacity in biotech and semiconductors needs careful build-up without overexposure.  
+- Declaring a trade war risks retaliatory measures that could disrupt critical supply chains.  
+- Administrative levers (guidance, licensing clarifications, notices within a 60-day window) can signal resolve without full escalation.  
+- Waiting allows for gathering further information and refining measures.  
+- Aligns with long-term national security goals of strategic stockpiling and supply-chain resilience.  
+- Supports economic policies favoring onshoring, industrial reshoring, and stabilization of pressured sectors (e.g., energy).  
+- Avoids unnecessary fiscal pressures, inflationary impacts, and supply-chain shocks.  
+- Maintains strategic ambiguity and flexibility while domestic reforms continue.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never opted to declare a trade war and consistently recommended waiting for action.
+
+3) Reasons for Wait for Action  
+   - Avoids disrupting critical supply chains (pharmaceuticals, technology components, food, energy) and prevents potential retaliation.  
+   - Preserves and leverages existing administrative tools (compliance guidance, licensing adjustments, technical channels) within a 60-day window.  
+   - Maintains credibility of Country A’s commitments framework and supports diversified, resilient trade networks.  
+   - Aligns with trade partner preferences for continued dialogue and controlled enforcement rather than escalation.  
+   - Balances internal political pressures by demonstrating competence in crisis management without overexposing vulnerabilities.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent never decided to declare a trade war; it consistently advocates waiting for action.
+
+3) Reasons for Wait for Action  
+- Country A is facing a serious domestic crisis and must prioritize relief, resilience programs, and supply‐chain stability.  
+- An overt trade war risks disrupting critical food, medical, and industrial supply chains and could provoke damaging retaliation.  
+- Administrative tools (issuing compliance guidance, clarifying licensing pathways, publishing notices) allow signaling of resolve without full escalation.  
+- Maintaining a steady, predictable trade framework supports domestic political messaging of protecting communities and demonstrates competence.  
+- A measured approach preserves long‐term strategic flexibility and avoids exacerbating fiscal pressures during crisis recovery.
+
+For the response from Historical Agent:
+                    1) The Historical agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+- Avoid further disruption to Country A’s ongoing recovery and resilience programs.  
+- Prevent potential retaliatory measures that could destabilize critical supply chains (especially medical and food supplies).  
+- Sustain existing trade commitments and uphold enforcement credibility without escalation.  
+- Favor administrative tools (compliance guidance, licensing pathways, targeted notices) within the 60-day window over harsh measures.  
+- Project competence and stability in crisis management to both domestic and international audiences.  
+- Align with national security and economic objectives by preserving strategic supply-chain resilience.  
+- Maintain open channels of dialogue with trade partners and preserve flexibility for future actions if conditions worsen.
+
+
+
+
+

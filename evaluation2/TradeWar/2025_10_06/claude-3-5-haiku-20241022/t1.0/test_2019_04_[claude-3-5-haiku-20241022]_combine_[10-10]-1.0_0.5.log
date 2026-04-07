@@ -1,0 +1,89 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The Economic agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War.  
+   The agent never decided to declare a trade war. It consistently recommends waiting.
+
+3) Reasons for Wait for Action.  
+   • Ongoing negotiations show potential for progress and Country B’s willingness to expand reciprocal purchases  
+   • Maintaining negotiation leverage and strategic ambiguity rather than risking escalation  
+   • Avoiding consumer price shocks and supply-chain disruptions from abrupt tariff increases  
+   • Protecting domestic economic interests by allowing continued dialogue and phased adjustments  
+   • Using the 60-day window to publish draft enforcement and purchase frameworks, set timetables, and issue exclusion/licensing guidance  
+   • Preserving flexibility for future escalation if negotiations stall, while developing administrative groundwork (review calendars, milestone-linked guidance, joint readouts)
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) The agent never decided to Declare Trade War; it consistently recommends Wait for Action.
+
+3) Reasons for Wait for Action:
+   • Ongoing negotiations show intermittent progress and potential for breakthroughs  
+   • Maintaining strategic ambiguity preserves bargaining leverage  
+   • Avoids premature escalation and potential economic or diplomatic disruption  
+   • Provides time to develop and publish draft enforcement frameworks, review calendars, and licensing/exclusion guidance within 60 days  
+   • Aligns with domestic political messaging balancing toughness with consumer sensitivity  
+   • Balances pressures from deal-making and hawkish internal factions, keeping all options open for future escalation if needed
+
+For the response from ResourceTech Agent:
+                    1) The Resource Technology consultant agent decides to declare trade war 3 times and wait for action 7 times.  
+2) Reasons for Declare Trade War  
+   - Strategic escalation to reinforce technology control objectives and maintain negotiation leverage  
+   - Protect sensitive technology sectors and demonstrate technological sovereignty  
+   - Signal a strong stance on technology transfer and unresolved structural trade issues  
+   - Support domestic capacity building in strategic components  
+   - Employ targeted administrative tools (tariff adjustments, licensing constraints) for visible enforcement  
+3) Reasons for Wait for Action  
+   - Maintain strategic ambiguity and preserve bargaining leverage in ongoing negotiations  
+   - Allow continued supply chain restructuring and domestic capacity building without sudden disruption  
+   - Preserve technological leadership by avoiding premature decoupling or escalation  
+   - Provide time to draft and publish enforcement frameworks, review calendars, and licensing guidance  
+   - Avoid unnecessary trade escalation and potential economic or supply‐chain shocks  
+   - Monitor technology transfer risks and internal political dynamics before taking harsher measures
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war for 0 times and wait for action for 10 times.  
+2) The agent totally wants to do Wait for Action.  
+3) Reasons for Wait for Action:  
+   • Ongoing negotiations are showing intermittent progress, and existing tariffs remain in place – a full escalation could derail talks.  
+   • Country A seeks verifiable commitments and greater leverage; a measured pause preserves bargaining power.  
+   • Avoiding immediate consumer and economic shock by maintaining strategic ambiguity rather than abrupt tariff increases.  
+   • Use the 60-day window to publish draft enforcement frameworks, set review calendars, and issue exclusion/licensing guidance.  
+   • Coordinate internally between deal-making and structural/hawkish factions while keeping diplomatic channels open.  
+   • Monitor and manage evolving trade-network dynamics—diversifying sources, stabilizing shipping routes—before any further escalation.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent has never decided to Declare Trade War—it fully favors waiting.
+
+3) Reasons for Wait for Action  
+- Maintain and build on ongoing negotiation momentum without abrupt escalation  
+- Preserve bargaining leverage and strategic ambiguity for future decision points  
+- Avoid sudden consumer shock and broader economic disruption  
+- Allow time to draft and publish enforcement frameworks, purchase frameworks, and exclusion/licensing guidance  
+- Signal cooperative intent while retaining credible escalation options  
+- Manage domestic political and factional pressures with a measured, phased approach  
+- Protect consumer interests and maintain narrative control over timing and scope  
+- Prepare contingency escalation mechanisms without triggering immediate retaliation
+
+For the response from Historical Agent:
+                    1) The Historical consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   - Maintain negotiation leverage and continue ongoing talks without prematurely escalating tensions.
+   - Avoid sudden economic shocks and protect domestic consumers from potential price increases or supply disruptions.
+   - Preserve strategic ambiguity and flexibility, keeping options open for phased or conditional escalation if needed.
+   - Use the 60-day window to publish draft enforcement frameworks, review calendars, and exclusion/licensing guidance.
+   - Build domestic capacity and set up verifiable commitments before any further trade measures.
+   - Prevent unintended automatic escalation steps and sustain pressure through existing tariffs rather than full war declaration.
+
+
+
+
+

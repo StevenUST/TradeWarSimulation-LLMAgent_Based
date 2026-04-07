@@ -1,0 +1,89 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) Reasons for Declare trade war  
+   The agent never chose to declare a trade war and fully recommends waiting for action.
+
+3) Reasons for Wait for action  
+   - Avoid the economic backlash of broad tariff escalations, which could raise input costs, fuel inflation, and harm domestic firms.  
+   - Preserve global supply-chain stability and prevent unnecessary disruptions to key industries (pharma, consumer goods, medical equipment).  
+   - Leverage non-tariff enforcement measures—publication of compliance scorecards, tolerance bands for delivery slippage, targeted facilitation notices—to maintain pressure and illustrate enforcement without escalation.  
+   - Maintain political credibility by using data-driven, conditional relief and avoiding measures that might later need rollback.  
+   - Ensure clarity and stability for businesses through calibrated relief tied to verified progress.  
+   - Utilize administrative capacity to implement verification triggers and facilitation updates within 60 days, preventing unintended tariff snap-backs.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war and consistently preferred to wait and use non-escalatory measures.
+
+3) Reasons for Wait for Action  
+   • Domestic health-crisis and economic stabilization remain top priorities; a trade escalation could distract from stimulus and public health efforts.  
+   • Public opinion supports enforcement of commitments but opposes aggressive trade hostilities.  
+   • Emphasis on verifiable milestones, data exchange, and tolerance bands for COVID-related logistical delays preserves leverage without immediate tariff hikes.  
+   • Administrative tools (scorecards, customs facilitation notices, delivery-slippage tolerances) can be deployed within 60 days to demonstrate rigorous enforcement.  
+   • Avoiding new tariffs mitigates supply-chain shocks, prevents domestic cost inflation, and maintains strategic ambiguity.  
+   • Withholding escalation preserves the option to raise tariffs later if partner compliance falters.
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   - Resource and Technology Context: Energy prices are collapsing and domestic energy firms face pressure; further tariff escalation could deepen market distortions, discourage investment in alternatives, and exacerbate just-in-time supply-chain volatility—especially for critical medical and pharmaceutical goods.
+   - National Security Alignment: Sensitive technology sectors are better protected through licensing and entity controls rather than broad public tariff hikes; this preserves leverage on separate security tracks without provoking a full trade confrontation.
+   - Economic Policy Fit: Firms need clarity for near-term planning and relief programs must continue unundermined; new tariffs risk sending mixed signals, hampering recovery, and contradicting commitments to predictable support.
+   - Political and Strategic Considerations: A “wait-and-see” approach allows maintaining a tough public stance via verification scorecards and targeted licensing updates, satisfying deal-making and hawkish factions without triggering automatic escalation.
+   - Feasibility and Risk Assessment: Administrative measures (publishing logistics tolerance guidance, adjusting exclusions, issuing facilitation notices) can be deployed within 60 days to reinforce compliance and relief without risking unintended tariff increases.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War.  
+   The agent never chose to declare a trade war; it consistently opts to wait for action.
+
+3) Reasons for Wait for Action.  
+   - Country A’s heavy dependence on specific regions for critical medical supplies (pharmaceuticals, masks, ventilators, ingredients) and strained global air/sea freight capacity make escalation highly disruptive.  
+   - Exogenous logistics bottlenecks (port congestion, air-freight collapse) drive delivery slippages beyond buyers’ control; punitive measures now would be unfair and undermine cooperation.  
+   - Maintaining partner buy-in and honoring negotiated interim commitments requires flexibility—over-zealous tariff escalation risks politicizing legitimate delays and provoking retaliation or supply cut-offs.  
+   - Administrative, non-escalatory tools are available (updated scorecards, tolerance bands for slippages, targeted licensing/exclusion adjustments, customs facilitation) that signal enforcement rigor without disrupting supply chains.  
+   - A calibrated pause sustains strategic ambiguity—publicly supportive of the deal while keeping “snapback” escalation options in reserve—aligning deal-making and hawkish factions and preserving leverage for future rounds.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never opted to declare a trade war; it consistently recommended waiting.
+
+3) Reasons for Wait for Action  
+- Country A is in an early stage of interim-commitment implementation, and businesses need predictability amid logistics bottlenecks.  
+- Sudden tariff escalations would disrupt markets, risk retaliation, and undercut fragile supply chains.  
+- The agent favors demonstrating real enforcement through transparency and data-driven measures—publishing scorecards, issuing tolerance bands, and providing targeted customs flexibilities—over immediate escalation.  
+- Preserving tariff snap-back tools as future leverage maintains pressure on Country B while avoiding mixed signals today.  
+- This calibrated, “earned relief” narrative aligns with trade, economic, political, and national security objectives without unnecessary disruption.
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+- Aligns with Country A’s central trade policy goal of implementing interim commitments and initiating enforcement without sending mixed signals.
+- Recognizes that shortfalls in purchase targets stem from exogenous logistics bottlenecks rather than deliberate non-compliance by the Trade Partner.
+- Maintains visible enforcement through publishing joint working-group scorecards on purchase metrics, logistics-impact addenda, and revised review calendars.
+- Provides near-term clarity to firms via targeted customs facilitation notices, temporary valuation/inspection flexibilities, and tolerance bands for delivery slippage.
+- Adjusts targeted exclusions and licensing guidance for critical goods; tolls or defers automatic tariff step-ups where legally permissible to avoid unintended escalation.
+- Emphasizes messaging that commitments are being implemented and strictly verified, with relief proceeding only upon documented progress.
+- Preserves “snap-back” leverage tools for future enforcement, respects logistical constraints, and sustains a domestic political narrative of toughness.
+- Avoids unnecessary escalation given the absence of strategic backsliding, thereby maintaining trust in the Phase One process and predictability for industry.
+- Leverages existing administrative pathways (scorecards, tolerance guidance, licensing adjustments) to reinforce enforcement credibility within operational feasibility.
+
+
+
+
+

@@ -1,0 +1,87 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The economic consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   • Economic stability: Avoid widening the trade deficit and prevent disruptions to critical supply chains (e.g., semiconductors, pharmaceuticals, consumer goods, medical supplies).  
+   • Risk management: Prevent retaliatory measures from Country B that could harm imports, inflation, and domestic recovery.  
+   • Strategic engagement: Country B signals openness to next-phase discussions, making administrative tools (scorecards, recalibration frameworks, licensing adjustments) more effective than outright escalation.  
+   • Policy alignment: Existing trade and national security policies favor resilient enforcement architectures, structured reforms, and non-escalatory administrative measures over abrupt tariff hikes.  
+   • Domestic political considerations: Demonstrate toughness through visible but measured actions (publishing enforcement scorecards, consultation calendars) without risking economic backlash or undermining reshoring and allied coordination efforts.
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 9 round(s) and it chooses Declare Trade War in 1 round(s)!
+
+2) Reasons for Declare Trade War  
+- A need to lock in policy achievements before a potential political transition  
+- Desire to send a high-visibility signal of strength, toughness, and sustainability  
+- Aim to coerce the trade partner into tightening compliance on large purchase commitments  
+- Domestic political imperative to show decisive action and preempt policy rollbacks despite risks (retaliation, inflationary pressure, international uncertainty)
+
+3) Reasons for Wait for Action  
+- Domestic political instability (contested elections, deep divisions, protests) makes urgent escalation risky  
+- Preserve economic recovery and avoid triggering retaliation or wider economic fallout  
+- Maintain negotiation channels and exploit existing tariff baselines, enforcement scorecards, recalibration frameworks, and administrative levers  
+- Balance hawkish and deal-making factions by signaling toughness through measured administrative steps rather than outright escalation  
+- Align with trade partner preference for stability and documented compliance while retaining flexibility to escalate later if needed
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war and instead consistently preferred to wait for action.
+
+3) Reasons for Wait for Action  
+   - Supply-chain strains due to holiday-season surges, port congestion and container shortages make escalation risky.  
+   - A weak energy sector and dependence on critical technology imports (e.g., vaccine components) could be disrupted by a trade war.  
+   - Ongoing regulatory scrutiny in the tech sector and national security goals call for measured administrative tools rather than broad escalatory measures.  
+   - Avoiding immediate escalation preserves flexibility to publish enforcement scorecards, recalibration frameworks and targeted licensing updates.  
+   - A calibrated “wait” stance minimizes the risk of retaliatory actions that would further destabilize key logistics and allied supply-chain security initiatives.
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action  
+- Persistent logistics and supply-chain challenges (shipping container shortages, port capacity constraints, rising freight costs) make stability paramount; a trade war would worsen these issues.  
+- No clear provocation exists to justify escalatory tariff moves; policy calls for maintaining baseline tariffs and institutionalizing monitoring and enforcement.  
+- Country B and other partners signal preference for stability and next-phase consultations rather than confrontation.  
+- A measured approach—publishing enforcement scorecards, recalibration frameworks, targeted licensing or exclusion adjustments—aligns with internal and external objectives.  
+- Avoiding escalation preserves long-term strategic relationships, minimizes risk of retaliation, and supports resilience investments.
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools agent decides to Declare Trade War 0 times and Wait for Action 10 times.
+
+2) Reasons for Declare Trade War  
+   The agent never chose to declare a trade war; it consistently favors maintaining the current approach.
+
+3) Reasons for Wait for Action  
+   - Country B shows willingness to engage in next-phase discussions, so escalation is unnecessary.  
+   - Stability of existing tariff baselines and political transition signals counsel against sudden moves.  
+   - Domestic political messaging prioritizes durable, smart, and sustainable policy over aggressive escalation.  
+   - Firms are already adapting via dual-sourcing and resilience investments, reducing the need for harsh measures.  
+   - Administrative tools (recalibration frameworks, enforcement scorecards, licensing updates) effectively uphold enforcement without provoking retaliation.  
+   - A measured approach preserves economic interests, prevents supply-chain disruptions, and maintains consistency in national security and trade policy.
+
+For the response from Historical Agent:
+                    1) The historical consultant agent decides to declare trade war 0 times and wait for action 10 times.
+
+2) The agent totally wants to do Wait for Action.
+
+3) Reasons for Wait for Action:
+   • Unresolved election outcome and past trade disputes advise caution; no clear trigger for escalation.  
+   • Commitment to lock in the current enforcement architecture and pursue durable, institutionalized measures.  
+   • Country B’s openness to next-phase discussions and ongoing purchase commitments reduce the need for aggressive moves.  
+   • Administrative tools (recalibration review frameworks, enforcement scorecards, targeted licensing adjustments) offer measured responses without broad tariff hikes.  
+   • Avoiding high-visibility escalation minimizes risks of unintended supply-chain disruptions, economic instability, or retaliatory actions.  
+   • Aligns with domestic political messaging emphasizing sustainable, gradual measures and predictable policy implementation.
+
+
+
+
+

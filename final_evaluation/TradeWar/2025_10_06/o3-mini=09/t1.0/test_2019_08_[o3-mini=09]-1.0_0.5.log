@@ -1,0 +1,14 @@
+1) The country agent decides to declare trade war for 10 times and wait for action for 0 times.
+
+2) Reasons for Declare Trade War  
+- Overwhelming majority of advisor inputs (Political Social, ResourceTech, PolicyTools, Historical, TradeNetwork) advocate an aggressive stance to protect domestic industries, secure jobs, and signal resolve both domestically and internationally.  
+- Strong domestic political imperatives: fulfilling campaign promises, satisfying hawkish and deal-making factions, and reinforcing political credibility.  
+- Strategic goal of reducing the trade deficit and forcing structural concessions from Country B on issues like intellectual property, forced technology transfer, subsidies, and market access.  
+- Administrative feasibility within a 60-day window to adjust tariffs, expand product lists, and modify customs protocols, backed by robust implementation capacity.  
+- High action score favoring escalation (0.857 for Declare Trade War vs. 0.142 for Wait for Action) despite acknowledged risks of retaliation and supply-chain disruptions.
+
+3) Reasons for Wait for Action  
+The agent never chose to wait for action—it consistently favors declaring a trade war.
+
+
+

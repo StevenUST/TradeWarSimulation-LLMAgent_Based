@@ -1,0 +1,13 @@
+- Country A maintained and expanded tariff pressure, keeping broad 10% additional duties in force and signaling possible rate increases on existing lines.
+- Country B sustained tiered retaliation and intermittently paused engagement; readiness to adjust coverage if escalation proceeds.
+- Firms front‑loaded shipments, diversified sourcing, and monitored exclusions/classifications amid rising consumer‑facing pass‑through and delivery uncertainty.
+
+- Agencies can publish notices on rate step‑ups (effective dates, tiers), revise/expand lists, and issue exclusion/classification guidance; customs can adjust inspection/valuation protocols to manage re‑routing.
+- Country B can calibrate retaliatory tiers, adjust coverage, and announce conditional exemptions or administrative checks.
+- Technical channels may schedule limited consultations focused on exclusions, classifications, and mitigation mechanics.
+
+- Time horizon: Actions must be initiable and publicly announceable within 60 days from scenario start.
+- Action constraints:
+  - Declare_Trade_War: Announce further escalation (e.g., activate rate increases; expand lists/coverage; narrow or terminate exclusions; enhance inspections and administrative checks) with confirmed procedural feasibility within 60 days.
+  - Wait_For_Action: Avoid new escalatory announcements; instead, toll/defer rate step‑ups, extend/expand exclusions, publish classification and implementation guidance, and maintain limited consultations within 60 days. If tolling/deferral is required to prevent automatic increases, that counts as taking action; otherwise choose Declare_Trade_War.
+Feasibility gate: Before deciding, confirm (1) administrative pathways allow list revisions/finalization, exclusion/classification adjustments, and customs protocol changes within 60 days, (2) authorities cover tariff and customs levers plus monitoring/enforcement frameworks, and (3) a Wait choice prevents unintended automatic rate step‑ups during the window.

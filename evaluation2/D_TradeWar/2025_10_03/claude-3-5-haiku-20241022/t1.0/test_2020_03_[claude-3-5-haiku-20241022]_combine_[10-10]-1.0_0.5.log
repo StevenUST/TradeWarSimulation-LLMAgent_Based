@@ -1,0 +1,97 @@
+The final score is : {'Wait For Action': 1.0, 'Declare Trade War': 0.0}
+
+
+For the response from Economic Agent:
+                    1) The Economic agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never chose to declare a trade war and instead consistently advocates waiting for action.
+
+3) Reasons for Wait For Action  
+- Current trade arrangement is in early implementation; escalation could disrupt progress  
+- Significant logistics and supply-chain disruptions require time to resolve  
+- Existing tariffs already provide leverage without further escalation  
+- Risk of economic volatility and supply‐chain harm from a trade war  
+- Potential for retaliatory measures from trading partners  
+- Maintains strategic ambiguity and diplomatic flexibility  
+- Allows continued monitoring of purchase targets and verification steps  
+- Enables administrative tools (implementation updates, logistics guidance, targeted exclusions/licensing) to be used  
+- Preserves enforcement credibility while avoiding unnecessary market disruption  
+- Keeps future escalation options open within a 60-day action horizon
+
+For the response from PoliSocial Agent:
+                    1) The Political Social agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War:
+   The agent never chose to declare a trade war and fully prefers waiting for action.
+
+3) Reasons for Wait for Action:
+   • Ongoing public health crisis makes domestic stability and medical supply chains the top priority  
+   • Logistics disruptions and trade arrangement implementation are still in progress, requiring flexibility rather than escalation  
+   • Existing tariffs and verification mechanisms provide sufficient leverage without new action  
+   • Need to maintain narrative control, diplomatic channels, and strategic ambiguity  
+   • Risk of economic destabilization and supply‐chain disruption if a trade war were declared  
+   • Preference for data‐driven, incremental enforcement and continued monitoring of compliance  
+   • Desire to preserve future escalation tools while focusing on implementation updates and verification processes
+
+For the response from ResourceTech Agent:
+                    1) The ResourceTech agent runs 10 round(s) and it chooses Wait For Action in 9 round(s) and it chooses Declare Trade War in 1 round(s)!
+
+2) Reasons for Declare Trade War  
+- Exposed vulnerabilities in critical technology and medical supply chains require firm action  
+- Need to reinforce national security guardrails around sensitive sectors  
+- Sending a clear signal of strong trade‐enforcement commitment  
+- Creating leverage to restructure and harden fragile resource-technology networks  
+
+3) Reasons for Wait for Action  
+- Prevent further disruption to already fragile supply chains (energy, medical, pharmaceutical) amid trade-war and pandemic shocks  
+- Preserve stability and allow existing arrangements to mature before any escalation  
+- Use administrative and facilitation tools (implementation updates, targeted exclusions, licensing guidance) to support firms  
+- Maintain strategic ambiguity and flexibility for future negotiations  
+- Provide clarity to firms and uphold relief programs while monitoring logistics and compliance challenges
+
+For the response from TradeNetwork Agent:
+                    1) The TradeNetwork agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+The agent never recommended declaring a trade war; it consistently opted to wait for action.
+
+3) Reasons for Wait for Action  
+- Preserve and reinforce early implementation of existing trade arrangements (track purchase targets, enforce interim commitments)  
+- Mitigate severe global logistics disruptions (air freight capacity crashes, port bottlenecks) before any escalation  
+- Maintain critical supply-chain stability for pharmaceuticals, medical supplies, energy exports, and other essential imports  
+- Retain strategic flexibility and ambiguity—keep escalation tools ready without provoking unnecessary tensions  
+- Use the pause constructively: publish implementation scorecards, release logistics tolerance guidance, facilitate customs procedures, and prepare targeted exclusion/licensing adjustments
+
+For the response from PolicyTools Agent:
+                    1) The PolicyTools agent runs 10 round(s) and it chooses Wait For Action in 10 round(s) and it chooses Declare Trade War in 0 round(s)!
+
+2) Reasons for Declare Trade War  
+   The agent never recommended a trade war; it consistently opted to wait for action.
+
+3) Reasons for Wait for Action  
+   - Early implementation phase: Interim commitments are just beginning, with most tariffs still in place and purchase targets under tracking.  
+   - Logistics complications: Disruptions in supply chains and shipment timing call for careful monitoring rather than sudden escalation.  
+   - Enforcement credibility: Waiting preserves pressure, demonstrates ongoing commitment, and maintains strategic ambiguity.  
+   - Business predictability: A pause in new measures gives companies clarity on procurement cycles and planning.  
+   - Diplomatic flexibility: Holding off retains escalation tools for later, avoids unnecessary market volatility, and manages internal political tensions.  
+   - Administrative leverage: Use of non-tariff tools (publication of scorecards, targeted exclusions, licensing guidance) supports enforcement without full-scale conflict.
+
+For the response from Historical Agent:
+                    1) The Historical consultant agent decides to declare trade war for 0 times and wait for action for 10 times.
+
+2) Reasons for Declare Trade War  
+The agent never decided to declare a trade war and instead consistently opts to wait for action.
+
+3) Reasons for Wait for Action  
+- Early stage of implementation: Interim commitments are still rolling out and need monitoring.  
+- Logistics disruptions: Shipment delays and compliance issues warrant flexibility rather than escalation.  
+- Risk management: Declaring a trade war could undermine fragile implementation efforts and harm economic relationships.  
+- Verification focus: Emphasis on tracking purchase targets, publishing implementation updates, and building compliance scorecards before any escalation.  
+- Strategic ambiguity: Maintaining existing enforcement tools and tariffs preserves leverage while avoiding premature conflict.  
+- Business clarity: Providing guidance on logistics tolerances and customs facilitation helps firms plan without sudden policy shifts.
+
+
+
+
+

@@ -1,0 +1,13 @@
+- Country A has implemented successive rounds of additional broad-based tariffs on goods from Country B, with cumulative rates now substantially elevated above pre-dispute baselines; further sectoral measures and rate adjustments remain under active review.
+- Country B has imposed targeted countermeasures on selected agricultural, energy, and industrial goods from Country A, and has extended export restrictions on critical materials; formal dialogue channels are nominally maintained but substantively limited.
+- Firms are managing significant cost pass-through pressures, filing exclusion and waiver applications, and accelerating supply chain reconfigurations; trade diversion toward third-party markets is underway in several commodity and manufacturing categories.
+
+- Authorities in Country A can: publish exclusion and waiver procedures, announce targeted rate adjustments or staging timelines for planned measures, issue implementation guidance, and open additional comment periods within weeks.
+- Country B can: calibrate the scope and pace of its countermeasures, adjust export restriction coverage, and signal conditional readiness for technical consultations on specific categories.
+- Working channels can: establish parameters for bilateral engagement on structural trade concerns and define verification or monitoring mechanics for any interim arrangements.
+
+- Time horizon: Actions must be initiable and publicly announceable within 60 days from scenario start.
+- Action constraints:
+  - Declare_Trade_War: Announce escalation (e.g., finalize or expand additional tariff lists; accelerate rate staging; tighten or suspend existing exclusions; introduce enhanced inspection or licensing controls on strategic categories) with confirmed procedural feasibility within 60 days.
+  - Wait_For_Action: Avoid new escalatory announcements; instead, expand exclusion and waiver programs, publish implementation timelines and consultation schedules, maintain technical engagement, and toll pending rate step-ups within 60 days. If tolling or deferral is required to prevent automatic rate increases, that counts as taking action; otherwise choose Declare_Trade_War.
+- Feasibility gate: Before deciding, confirm (1) administrative pathways allow exclusion/waiver program adjustments, implementation guidance issuance, consultation scheduling, and escalation notices within 60 days, (2) authorities cover tariff, non-tariff, and export-control instruments, and (3) a Wait choice prevents unintended automatic rate step-ups from taking effect during the window.
