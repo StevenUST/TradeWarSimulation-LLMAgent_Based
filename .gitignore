@@ -4,6 +4,10 @@
 # Claude Code
 .claude/
 
+# Personal files
+web/STUDY_NOTES.md
+web/resume_project.txt
+
 # Local test files
 aitest.py
 *.pdf
